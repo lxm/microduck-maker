@@ -1,0 +1,704 @@
+[
+  {
+    "ref": "TP1",
+    "pin": "1",
+    "attribute": 0,
+    "native_xy_mm": [
+      101.3,
+      130.5
+    ],
+    "size_mm": [
+      1.8,
+      1.8
+    ],
+    "drill_mm": [
+      0.5,
+      0.5
+    ],
+    "net": "/DATA"
+  },
+  {
+    "ref": "H3",
+    "pin": "",
+    "attribute": 3,
+    "native_xy_mm": [
+      108.0,
+      122.5
+    ],
+    "size_mm": [
+      2.0,
+      2.0
+    ],
+    "drill_mm": [
+      2.0,
+      2.0
+    ],
+    "net": ""
+  },
+  {
+    "ref": "TP3",
+    "pin": "1",
+    "attribute": 0,
+    "native_xy_mm": [
+      103.0,
+      120.7
+    ],
+    "size_mm": [
+      1.8,
+      1.8
+    ],
+    "drill_mm": [
+      0.5,
+      0.5
+    ],
+    "net": "/GND"
+  },
+  {
+    "ref": "H2",
+    "pin": "",
+    "attribute": 3,
+    "native_xy_mm": [
+      92.0,
+      127.5
+    ],
+    "size_mm": [
+      2.0,
+      2.0
+    ],
+    "drill_mm": [
+      2.0,
+      2.0
+    ],
+    "net": ""
+  },
+  {
+    "ref": "TP2",
+    "pin": "1",
+    "attribute": 0,
+    "native_xy_mm": [
+      97.0,
+      120.7
+    ],
+    "size_mm": [
+      1.8,
+      1.8
+    ],
+    "drill_mm": [
+      0.5,
+      0.5
+    ],
+    "net": "/VBUS_SERVO"
+  },
+  {
+    "ref": "H1",
+    "pin": "",
+    "attribute": 3,
+    "native_xy_mm": [
+      108.0,
+      127.5
+    ],
+    "size_mm": [
+      2.0,
+      2.0
+    ],
+    "drill_mm": [
+      2.0,
+      2.0
+    ],
+    "net": ""
+  },
+  {
+    "ref": "C1",
+    "pin": "1",
+    "attribute": 1,
+    "native_xy_mm": [
+      97.7925,
+      125.0
+    ],
+    "size_mm": [
+      2.245,
+      2.59
+    ],
+    "drill_mm": [
+      0.0,
+      0.0
+    ],
+    "net": "/VBUS_SERVO"
+  },
+  {
+    "ref": "C1",
+    "pin": "2",
+    "attribute": 1,
+    "native_xy_mm": [
+      104.2075,
+      125.0
+    ],
+    "size_mm": [
+      2.245,
+      2.59
+    ],
+    "drill_mm": [
+      0.0,
+      0.0
+    ],
+    "net": "/GND"
+  },
+  {
+    "ref": "H4",
+    "pin": "",
+    "attribute": 3,
+    "native_xy_mm": [
+      92.0,
+      122.5
+    ],
+    "size_mm": [
+      2.0,
+      2.0
+    ],
+    "drill_mm": [
+      2.0,
+      2.0
+    ],
+    "net": ""
+  },
+  {
+    "ref": "J2",
+    "pin": "1",
+    "attribute": 0,
+    "native_xy_mm": [
+      93.3,
+      143.25
+    ],
+    "size_mm": [
+      1.2,
+      1.2
+    ],
+    "drill_mm": [
+      0.7,
+      0.7
+    ],
+    "net": "/DATA"
+  },
+  {
+    "ref": "J2",
+    "pin": "1",
+    "attribute": 1,
+    "native_xy_mm": [
+      91.6,
+      143.25
+    ],
+    "size_mm": [
+      2.0,
+      0.89
+    ],
+    "drill_mm": [
+      0.0,
+      0.0
+    ],
+    "net": "/DATA"
+  },
+  {
+    "ref": "J2",
+    "pin": "2",
+    "attribute": 1,
+    "native_xy_mm": [
+      95.0,
+      141.25
+    ],
+    "size_mm": [
+      2.0,
+      0.89
+    ],
+    "drill_mm": [
+      0.0,
+      0.0
+    ],
+    "net": "/VBUS_SERVO"
+  },
+  {
+    "ref": "J2",
+    "pin": "2",
+    "attribute": 0,
+    "native_xy_mm": [
+      93.3,
+      141.25
+    ],
+    "size_mm": [
+      1.2,
+      1.2
+    ],
+    "drill_mm": [
+      0.7,
+      0.7
+    ],
+    "net": "/VBUS_SERVO"
+  },
+  {
+    "ref": "J2",
+    "pin": "3",
+    "attribute": 0,
+    "native_xy_mm": [
+      93.3,
+      139.25
+    ],
+    "size_mm": [
+      1.2,
+      1.2
+    ],
+    "drill_mm": [
+      0.7,
+      0.7
+    ],
+    "net": "/GND"
+  },
+  {
+    "ref": "J2",
+    "pin": "3",
+    "attribute": 1,
+    "native_xy_mm": [
+      91.6,
+      139.25
+    ],
+    "size_mm": [
+      2.0,
+      0.89
+    ],
+    "drill_mm": [
+      0.0,
+      0.0
+    ],
+    "net": "/GND"
+  },
+  {
+    "ref": "J5",
+    "pin": "1",
+    "attribute": 0,
+    "native_xy_mm": [
+      86.75,
+      128.0
+    ],
+    "size_mm": [
+      1.6,
+      1.6
+    ],
+    "drill_mm": [
+      0.85,
+      0.85
+    ],
+    "net": "/DATA"
+  },
+  {
+    "ref": "J5",
+    "pin": "2",
+    "attribute": 0,
+    "native_xy_mm": [
+      86.75,
+      130.0
+    ],
+    "size_mm": [
+      1.6,
+      1.6
+    ],
+    "drill_mm": [
+      0.85,
+      0.85
+    ],
+    "net": "/VBUS_SERVO"
+  },
+  {
+    "ref": "J5",
+    "pin": "3",
+    "attribute": 0,
+    "native_xy_mm": [
+      86.75,
+      132.0
+    ],
+    "size_mm": [
+      1.6,
+      1.6
+    ],
+    "drill_mm": [
+      0.85,
+      0.85
+    ],
+    "net": "/GND"
+  },
+  {
+    "ref": "J6",
+    "pin": "1",
+    "attribute": 0,
+    "native_xy_mm": [
+      86.75,
+      118.0
+    ],
+    "size_mm": [
+      1.6,
+      1.6
+    ],
+    "drill_mm": [
+      0.85,
+      0.85
+    ],
+    "net": "/DATA"
+  },
+  {
+    "ref": "J6",
+    "pin": "2",
+    "attribute": 0,
+    "native_xy_mm": [
+      86.75,
+      120.0
+    ],
+    "size_mm": [
+      1.6,
+      1.6
+    ],
+    "drill_mm": [
+      0.85,
+      0.85
+    ],
+    "net": "/VBUS_SERVO"
+  },
+  {
+    "ref": "J6",
+    "pin": "3",
+    "attribute": 0,
+    "native_xy_mm": [
+      86.75,
+      122.0
+    ],
+    "size_mm": [
+      1.6,
+      1.6
+    ],
+    "drill_mm": [
+      0.85,
+      0.85
+    ],
+    "net": "/GND"
+  },
+  {
+    "ref": "J4",
+    "pin": "1",
+    "attribute": 0,
+    "native_xy_mm": [
+      93.3,
+      110.75
+    ],
+    "size_mm": [
+      1.2,
+      1.2
+    ],
+    "drill_mm": [
+      0.7,
+      0.7
+    ],
+    "net": "/DATA"
+  },
+  {
+    "ref": "J4",
+    "pin": "1",
+    "attribute": 1,
+    "native_xy_mm": [
+      91.6,
+      110.75
+    ],
+    "size_mm": [
+      2.0,
+      0.89
+    ],
+    "drill_mm": [
+      0.0,
+      0.0
+    ],
+    "net": "/DATA"
+  },
+  {
+    "ref": "J4",
+    "pin": "2",
+    "attribute": 1,
+    "native_xy_mm": [
+      95.0,
+      108.75
+    ],
+    "size_mm": [
+      2.0,
+      0.89
+    ],
+    "drill_mm": [
+      0.0,
+      0.0
+    ],
+    "net": "/VBUS_SERVO"
+  },
+  {
+    "ref": "J4",
+    "pin": "2",
+    "attribute": 0,
+    "native_xy_mm": [
+      93.3,
+      108.75
+    ],
+    "size_mm": [
+      1.2,
+      1.2
+    ],
+    "drill_mm": [
+      0.7,
+      0.7
+    ],
+    "net": "/VBUS_SERVO"
+  },
+  {
+    "ref": "J4",
+    "pin": "3",
+    "attribute": 0,
+    "native_xy_mm": [
+      93.3,
+      106.75
+    ],
+    "size_mm": [
+      1.2,
+      1.2
+    ],
+    "drill_mm": [
+      0.7,
+      0.7
+    ],
+    "net": "/GND"
+  },
+  {
+    "ref": "J4",
+    "pin": "3",
+    "attribute": 1,
+    "native_xy_mm": [
+      91.6,
+      106.75
+    ],
+    "size_mm": [
+      2.0,
+      0.89
+    ],
+    "drill_mm": [
+      0.0,
+      0.0
+    ],
+    "net": "/GND"
+  },
+  {
+    "ref": "J1",
+    "pin": "1",
+    "attribute": 1,
+    "native_xy_mm": [
+      108.4,
+      139.25
+    ],
+    "size_mm": [
+      2.0,
+      0.89
+    ],
+    "drill_mm": [
+      0.0,
+      0.0
+    ],
+    "net": "/DATA"
+  },
+  {
+    "ref": "J1",
+    "pin": "1",
+    "attribute": 0,
+    "native_xy_mm": [
+      106.7,
+      139.25
+    ],
+    "size_mm": [
+      1.2,
+      1.2
+    ],
+    "drill_mm": [
+      0.7,
+      0.7
+    ],
+    "net": "/DATA"
+  },
+  {
+    "ref": "J1",
+    "pin": "2",
+    "attribute": 0,
+    "native_xy_mm": [
+      106.7,
+      141.25
+    ],
+    "size_mm": [
+      1.2,
+      1.2
+    ],
+    "drill_mm": [
+      0.7,
+      0.7
+    ],
+    "net": "/VBUS_SERVO"
+  },
+  {
+    "ref": "J1",
+    "pin": "2",
+    "attribute": 1,
+    "native_xy_mm": [
+      105.0,
+      141.25
+    ],
+    "size_mm": [
+      2.0,
+      0.89
+    ],
+    "drill_mm": [
+      0.0,
+      0.0
+    ],
+    "net": "/VBUS_SERVO"
+  },
+  {
+    "ref": "J1",
+    "pin": "3",
+    "attribute": 1,
+    "native_xy_mm": [
+      108.4,
+      143.25
+    ],
+    "size_mm": [
+      2.0,
+      0.89
+    ],
+    "drill_mm": [
+      0.0,
+      0.0
+    ],
+    "net": "/GND"
+  },
+  {
+    "ref": "J1",
+    "pin": "3",
+    "attribute": 0,
+    "native_xy_mm": [
+      106.7,
+      143.25
+    ],
+    "size_mm": [
+      1.2,
+      1.2
+    ],
+    "drill_mm": [
+      0.7,
+      0.7
+    ],
+    "net": "/GND"
+  },
+  {
+    "ref": "J3",
+    "pin": "1",
+    "attribute": 1,
+    "native_xy_mm": [
+      108.4,
+      106.75
+    ],
+    "size_mm": [
+      2.0,
+      0.89
+    ],
+    "drill_mm": [
+      0.0,
+      0.0
+    ],
+    "net": "/DATA"
+  },
+  {
+    "ref": "J3",
+    "pin": "1",
+    "attribute": 0,
+    "native_xy_mm": [
+      106.7,
+      106.75
+    ],
+    "size_mm": [
+      1.2,
+      1.2
+    ],
+    "drill_mm": [
+      0.7,
+      0.7
+    ],
+    "net": "/DATA"
+  },
+  {
+    "ref": "J3",
+    "pin": "2",
+    "attribute": 0,
+    "native_xy_mm": [
+      106.7,
+      108.75
+    ],
+    "size_mm": [
+      1.2,
+      1.2
+    ],
+    "drill_mm": [
+      0.7,
+      0.7
+    ],
+    "net": "/VBUS_SERVO"
+  },
+  {
+    "ref": "J3",
+    "pin": "2",
+    "attribute": 1,
+    "native_xy_mm": [
+      105.0,
+      108.75
+    ],
+    "size_mm": [
+      2.0,
+      0.89
+    ],
+    "drill_mm": [
+      0.0,
+      0.0
+    ],
+    "net": "/VBUS_SERVO"
+  },
+  {
+    "ref": "J3",
+    "pin": "3",
+    "attribute": 1,
+    "native_xy_mm": [
+      108.4,
+      110.75
+    ],
+    "size_mm": [
+      2.0,
+      0.89
+    ],
+    "drill_mm": [
+      0.0,
+      0.0
+    ],
+    "net": "/GND"
+  },
+  {
+    "ref": "J3",
+    "pin": "3",
+    "attribute": 0,
+    "native_xy_mm": [
+      106.7,
+      110.75
+    ],
+    "size_mm": [
+      1.2,
+      1.2
+    ],
+    "drill_mm": [
+      0.7,
+      0.7
+    ],
+    "net": "/GND"
+  }
+]

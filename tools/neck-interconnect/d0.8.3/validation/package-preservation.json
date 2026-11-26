@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "source_revision": "D0.8.3",
+  "date": "2026-11-26",
+  "byte_identical_file_count": 91,
+  "model_reference_only_changes": [
+    {
+      "path": "pcb/Neck.pretty/CaseMount_Lower_AssemblyReference.kicad_mod",
+      "only_optional_servo_model_references_removed": true
+    },
+    {
+      "path": "pcb/Neck.pretty/CaseMount_Upper_AssemblyReference.kicad_mod",
+      "only_optional_servo_model_references_removed": true
+    },
+    {
+      "path": "pcb/neck_D0.kicad_pcb",
+      "only_optional_servo_model_references_removed": true
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_single/MicroDuck_Neck_D0_8_3_4L_single_25p5x40.kicad_pcb",
+      "only_optional_servo_model_references_removed": true
+    }
+  ],
+  "all_fabrication_ZIPs_and_Gerbers_byte_identical": true,
+  "all_BOM_and_CPL_csv_byte_identical": true,
+  "J5_J6_latest_rotated_model_sha256": "ad2daec779d53d5cdbdfa97045b463f4af4999733ee39ec2f3c62a5e174697d8",
+  "pads_holes_tracks_outline_silk_and_model_poses_unchanged": true,
+  "scope": "Direct serialized source comparison; only optional servo model nodes removed. Public ERC/DRC is separately rerun.",
+  "metadata_only_changes": [
+    "pcb/models3d/models.json: removed inventory entries for omitted servo reference models"
+  ]
+}

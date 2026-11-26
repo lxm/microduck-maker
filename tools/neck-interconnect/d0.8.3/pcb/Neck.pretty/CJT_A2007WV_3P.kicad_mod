@@ -1,0 +1,171 @@
+(footprint "CJT_A2007WV_3P"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "CJT A2007WV-3P, 2mm pitch, 0.8mm recommended holes; D0 uses 0.85mm holes.")
+	(property "Reference" "J6"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "d3d50542-5b65-491f-a696-478a914bd644")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "HEAD_HARNESS"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c6599684-788e-43d0-a073-3593f71543b2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/6469311875499926955fad1859f3fd93.pdf?productCode=C225336"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "eeb7870b-2e19-41f0-96be-f2b1977b54d0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7cabf0cd-168b-4692-a93b-3f18d4cff038")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "MPN" "A2007WV-3P"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "5ad6a815-f00b-4407-b268-c5705273eb99")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "CJT"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "6a707e07-1a23-4b64-bc05-baa7867450d5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "BOM Comments" "Selected A2007WV-3P C225336. Through-hole on B.Cu servo side. Check keyed opening and pin1 DATA."
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "5f63b30d-c35d-4f14-99da-28b2af702ec7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC" "C225336"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "bc40bffd-117d-489e-94b6-64599894ba8c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify mirror)
+		)
+	)
+	(property "Assembly Method" "Through-hole on B.Cu (servo side). No spacer. TH part selected; original alternative SMT lands retained but not populated."
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "ed4d4f4f-cf25-4f37-9992-af0432deaf8a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify mirror)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -4.23 -2.049999)
+		(end 4.23 2.049999)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "c519b332-853b-4fa2-a385-dd960353ca95")
+	)
+	(fp_rect
+		(start -3.98 -1.8)
+		(end 3.98 1.8)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "09e45eea-606c-466b-9916-f1e95208c93b")
+	)
+	(pad "1" thru_hole circle
+		(at -2 0)
+		(size 1.6 1.6)
+		(drill 0.85)
+		(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+		(remove_unused_layers no)
+		(uuid "f50ab91e-9b12-44ae-8300-aa7f20561702")
+	)
+	(pad "2" thru_hole circle
+		(at 0 0)
+		(size 1.6 1.6)
+		(drill 0.85)
+		(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+		(remove_unused_layers no)
+		(uuid "4205b5f9-3128-483a-8dc7-7e7319e290b6")
+	)
+	(pad "3" thru_hole circle
+		(at 2 0)
+		(size 1.6 1.6)
+		(drill 0.85)
+		(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+		(remove_unused_layers no)
+		(uuid "ea6299c6-5cde-4f3d-84e3-b332e67ed0b8")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/models3d/A2007WV_3P.step"
+		(offset
+			(xyz 0 0 -0.04)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

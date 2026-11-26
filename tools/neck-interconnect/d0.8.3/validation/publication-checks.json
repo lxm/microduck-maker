@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "date": "2026-11-26",
+  "kicad_version": "10.0.6",
+  "checks": {
+    "packaged_master_DRC_violations": 0,
+    "packaged_master_unconnected_items": 0,
+    "packaged_schematic_parity_issues": 0,
+    "packaged_ERC_violations": 0,
+    "offline_archive_validation": "PASS",
+    "repository_offline_validation": "PASS",
+    "existing_servo_debug_tests": 28,
+    "existing_calibrator_tests": 141,
+    "documentation_relative_links": "PASS",
+    "original_manufacturing_ZIPs_and_CSVs": "BYTE_IDENTICAL",
+    "all_original_pads_holes_tracks_vias_outline_silk": "PRESERVED"
+  },
+  "rendered_previews": {
+    "board": "pcb/neck_D0.kicad_pcb",
+    "command": "kicad-cli pcb render pcb/neck_D0.kicad_pcb --side top|bottom --background opaque --width 1200 --height 1500 --output docs/current-front|back.png"
+  },
+  "scope": "Publication integrity and archived design checks; no new hardware-load/temperature qualification performed."
+}

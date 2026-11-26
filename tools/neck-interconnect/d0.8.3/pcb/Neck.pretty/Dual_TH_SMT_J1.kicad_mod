@@ -1,0 +1,204 @@
+(footprint "Dual_TH_SMT_J1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Three original crimp-wire conductors at 2mm pitch, through unchanged plated holes. Original AMP2.0 housing on servo side, fillets on outside.")
+	(property "Reference" "J1"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "f9cc3755-4716-4c70-a4b4-c219af6658eb")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "DUAL_TH_SMT_3P"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3d69a22b-d55a-451b-b010-113d88b78558")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/5e72b1bb490a9c8dfd5b90cf1a3549df.pdf?productCode=C46061726"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a8007a85-3bcd-4669-a238-71afa90c01ce")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "40bc1648-7a3f-4c92-a501-c533d02271fc")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "MPN" "HX PM2.0-1x3P ZC H6.35"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "77de3301-489a-4472-8b53-68758a1d791b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "hanxia"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "45e79807-1448-41f2-9d47-2739a4910849")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "BOM Comments" "Selected TH female header, pitch2.0, H6.35, body6.4x2.0mm, tail2.8mm. Original drill0.7/pad1.2mm and all SMT alternative pads retained unchanged by user instruction. Rated1.5A; servo round-pin mating/contact requires sample test. 3D external-envelope reference only."
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "c69d3076-f997-4c8f-b3d5-0ffa80368a82")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Parts per Reference" "1"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "de6e39f3-a357-4c63-8c82-001b9cfee321")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Assembly Method" "Through-hole on B.Cu (servo side). No spacer. TH part selected; original alternative SMT lands retained but not populated."
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "57e33921-f72d-4089-aa25-dbb03ea6e62d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC" "C46061726"
+		(at 0 0 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "bd4c0b81-49b6-49c7-9c39-1004af611461")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify mirror)
+		)
+	)
+	(attr smd through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -2.985 -0.985)
+		(end 2.985 0.985)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "27619a16-cd57-4400-853f-91bb2b6c37f6")
+	)
+	(fp_rect
+		(start -2.735 -0.735)
+		(end 2.735 0.735)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "643f0d4d-d604-49bb-ace0-4d593589fa44")
+	)
+	(pad "1" thru_hole circle
+		(at -2 0)
+		(size 1.2 1.2)
+		(drill 0.7)
+		(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+		(remove_unused_layers no)
+		(uuid "d1596454-43ee-4ac0-8c2c-1ce699b1bcf3")
+	)
+	(pad "1" smd rect
+		(at -2 1.7 270)
+		(size 2 0.89)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "2bc4054c-943e-45c3-a06d-3d28a0eb3f14")
+	)
+	(pad "2" smd rect
+		(at 0 -1.7 270)
+		(size 2 0.89)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "69877a19-6580-4fba-89b4-ae62166cc39a")
+	)
+	(pad "2" thru_hole circle
+		(at 0 0)
+		(size 1.2 1.2)
+		(drill 0.7)
+		(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+		(remove_unused_layers no)
+		(uuid "89738ac6-26dd-4d9b-926e-48c90e0bcca2")
+	)
+	(pad "3" thru_hole circle
+		(at 2 0)
+		(size 1.2 1.2)
+		(drill 0.7)
+		(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+		(remove_unused_layers no)
+		(uuid "7eaa8971-2ab7-4eb2-9790-6a9467e0c808")
+	)
+	(pad "3" smd rect
+		(at 2 1.7 270)
+		(size 2 0.89)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "8c9d80f3-fe5a-48ce-9eaf-0b4b0955c1da")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/models3d/Hanxia_C46061726_H6p35_reference.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

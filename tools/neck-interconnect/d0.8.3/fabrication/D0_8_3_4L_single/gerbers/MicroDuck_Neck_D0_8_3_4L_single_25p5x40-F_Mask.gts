@@ -1,0 +1,104 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.6*%
+%TF.CreationDate,2026-11-13T14:16:01+08:00*%
+%TF.ProjectId,MicroDuck_Neck_D0_8_3_4L_single_25p5x40,4d696372-6f44-4756-936b-5f4e65636b5f,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Soldermask,Top*%
+%TF.FilePolarity,Negative*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 10.0.6) date 2026-11-13 14:16:01*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+G04 Aperture macros list*
+%AMRoundRect*
+0 Rectangle with rounded corners*
+0 $1 Rounding radius*
+0 $2 $3 $4 $5 $6 $7 $8 $9 X,Y pos of 4 corners*
+0 Add a 4 corners polygon primitive as box body*
+4,1,4,$2,$3,$4,$5,$6,$7,$8,$9,$2,$3,0*
+0 Add four circle primitives for the rounded corners*
+1,1,$1+$1,$2,$3*
+1,1,$1+$1,$4,$5*
+1,1,$1+$1,$6,$7*
+1,1,$1+$1,$8,$9*
+0 Add four rect primitives between the rounded corners*
+20,1,$1+$1,$2,$3,$4,$5,0*
+20,1,$1+$1,$4,$5,$6,$7,0*
+20,1,$1+$1,$6,$7,$8,$9,0*
+20,1,$1+$1,$8,$9,$2,$3,0*%
+G04 Aperture macros list end*
+%ADD10C,1.800000*%
+%ADD11C,2.000000*%
+%ADD12RoundRect,0.250001X-0.872499X-1.044999X0.872499X-1.044999X0.872499X1.044999X-0.872499X1.044999X0*%
+%ADD13C,1.200000*%
+%ADD14C,1.600000*%
+G04 APERTURE END LIST*
+D10*
+%TO.C,TP1*%
+X16800000Y-25500000D03*
+%TD*%
+D11*
+%TO.C,H3*%
+X23500000Y-17500000D03*
+%TD*%
+D10*
+%TO.C,TP3*%
+X18500000Y-15700000D03*
+%TD*%
+D11*
+%TO.C,H2*%
+X7500000Y-22500000D03*
+%TD*%
+D10*
+%TO.C,TP2*%
+X12500000Y-15700000D03*
+%TD*%
+D11*
+%TO.C,H1*%
+X23500000Y-22500000D03*
+%TD*%
+D12*
+%TO.C,C1*%
+X13292500Y-20000000D03*
+X19707500Y-20000000D03*
+%TD*%
+D11*
+%TO.C,H4*%
+X7500000Y-17500000D03*
+%TD*%
+D13*
+%TO.C,J2*%
+X8800000Y-38250000D03*
+X8800000Y-36250000D03*
+X8800000Y-34250000D03*
+%TD*%
+D14*
+%TO.C,J5*%
+X2250000Y-23000000D03*
+X2250000Y-25000000D03*
+X2250000Y-27000000D03*
+%TD*%
+%TO.C,J6*%
+X2250000Y-13000000D03*
+X2250000Y-15000000D03*
+X2250000Y-17000000D03*
+%TD*%
+D13*
+%TO.C,J4*%
+X8800000Y-5750000D03*
+X8800000Y-3750000D03*
+X8800000Y-1750000D03*
+%TD*%
+%TO.C,J1*%
+X22200000Y-34250000D03*
+X22200000Y-36250000D03*
+X22200000Y-38250000D03*
+%TD*%
+%TO.C,J3*%
+X22200000Y-1750000D03*
+X22200000Y-3750000D03*
+X22200000Y-5750000D03*
+%TD*%
+M02*

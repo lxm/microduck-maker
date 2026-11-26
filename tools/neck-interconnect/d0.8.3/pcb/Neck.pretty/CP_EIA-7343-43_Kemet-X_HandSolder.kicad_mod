@@ -1,0 +1,246 @@
+(footprint "CP_EIA-7343-43_Kemet-X_HandSolder"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Tantalum Capacitor SMD Kemet-X (7343-43 Metric), IPC-7352 nominal, (Body size from: http://www.kemet.com/Lists/ProductCatalog/Attachments/253/KEM_TC101_STD.pdf)")
+	(tags "capacitor tantalum")
+	(property "Reference" "C1"
+		(at 0 -3.3 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "d70d8bbf-80a2-47d6-b88b-890d68b49f77")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "1000uF_10V"
+		(at 0 3.1 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dbf284e1-0512-45d0-bd64-72a82d251865")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c4218bc9-7239-4df9-9ede-ff712493c715")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "be66eb1c-b759-4ce4-8c50-2fb2f2a0bcc1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "7650f1d4-2770-4d83-abf4-9c84f0d13cca")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "TBD_NOT_IDENTIFIED_USER_PART"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "39a423f7-c9b4-4222-becf-c53363f3277d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "TBD_NOT_IDENTIFIED"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0c61f1b5-be05-4c47-9fc4-d1afc5f86f30")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "BOM Comments" "User-specified 1000uF 10V 7343H E-case. Manufacturer/MPN/technology not identified. Generic 7343-43 reference 3D model only; voltage derating and actual dimensions pending."
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "84b5ea95-eb1e-478e-8e7c-ad77291472fe")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Assembly Method" "F.Cu outer face; pad1 +VBUS, pad2 GND. No spacers. User-specified capacitor, verify actual part before fitting."
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fc3fe5c1-cf94-475b-9345-cbc2b5ac72e5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.59 -2.26)
+		(end -4.59 2.26)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "22755a55-31cf-4cef-b5b9-4fb33fd92a95")
+	)
+	(fp_line
+		(start -4.59 2.26)
+		(end 3.65 2.26)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d18b2e8d-b3e4-4340-87fd-0d21890e2476")
+	)
+	(fp_line
+		(start 3.65 -2.26)
+		(end -4.59 -2.26)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5bc3dfc6-1af9-4ae1-a339-24d11111ba4d")
+	)
+	(fp_rect
+		(start -4.58 -2.4)
+		(end 4.58 2.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "f105ff43-f1ba-414c-a282-834a47e37778")
+	)
+	(fp_line
+		(start -3.65 -1.15)
+		(end -3.65 2.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fae6d494-4564-4cf7-966a-b571008a794b")
+	)
+	(fp_line
+		(start -3.65 2.15)
+		(end 3.65 2.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "acdcc18f-c398-42f2-9c4e-596610b45880")
+	)
+	(fp_line
+		(start -2.65 -2.15)
+		(end -3.65 -1.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ba43886e-7bfe-45e5-86a5-6fc36786c0b1")
+	)
+	(fp_line
+		(start 3.65 -2.15)
+		(end -2.65 -2.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fd2e8075-3895-4d37-b38c-c56b9213a4c6")
+	)
+	(fp_line
+		(start 3.65 2.15)
+		(end 3.65 -2.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "62df8aee-ef44-49fa-8543-d8706da341f1")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "7858e0c8-ddbb-4367-b8fe-d0bc2c853299")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -3.2075 0)
+		(size 2.245 2.59)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.111359)
+		(zone_connect 2)
+		(uuid "da989d0e-c6e8-4e90-9193-592795848a70")
+	)
+	(pad "2" smd roundrect
+		(at 3.2075 0)
+		(size 2.245 2.59)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.111359)
+		(zone_connect 1)
+		(uuid "0e58d123-7fc4-43a9-b031-ad20af1dacce")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/models3d/CP_7343_43_Kemet_X.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

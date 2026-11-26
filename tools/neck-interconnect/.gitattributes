@@ -1,5 +1,10 @@
 # Keep archived CAD/manufacturing bytes stable for SHA-256 checks on every OS.
 d0.8.1/** -text
+d0.8.3/** -text
 # CAD exports contain intentional whitespace; review their recorded hashes.
 *.step -diff
 *.csv whitespace=cr-at-eol
+# Native CAD and upstream license are archived verbatim, including whitespace.
+d0.8.3/**/*.kicad_pcb -whitespace
+d0.8.3/**/*.kicad_mod -whitespace
+d0.8.3/licenses/CC-BY-SA-4.0.txt -whitespace

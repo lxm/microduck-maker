@@ -13,9 +13,9 @@
 | 舵机编号与装配对照 | 飞特 HD-1910 版的 15 颗舵机位置、编号与装配检查 | [tools/servo-guide](tools/servo-guide/) · [在线查看](https://lxm.github.io/microduck-servo-guide/) |
 | 零位标定支架 | 6 件 STL、装配参考与代打说明 | [tools/zero-fixture](tools/zero-fixture/) |
 | 硅胶脚底翻模（正在尝试中） | 原尺寸版固定失败、需皮筋兜住；本次硅胶很防滑，后续 A–D 四版待实验 | [下载模具与使用方法](tools/silicone-sole-mold/) |
-| 颈部舵机连接板 | D0.8.1 原配胶壳短线焊接版：KiCad、板级 3D、单板／六联制造文件与接线说明 | [tools/neck-interconnect](tools/neck-interconnect/) |
+| 颈部舵机连接板 | D0.8.3 四层排母版与 D0.8.1 焊线版：KiCad、板级 3D、单板／六联 Gerber、BOM、坐标与装配说明 | [tools/neck-interconnect](tools/neck-interconnect/) |
 
-仓库包含标定与装配工具的源码、第三方资源、使用说明和离线验证程序，以及零位标定支架的 STL 打印文件（不含支架 STEP）、颈部连接板的可编辑 PCB 和板级 STEP。支架保留原设计，已知配合问题和来源说明见其目录。颈部板当前收录原配胶壳短线穿孔焊接版，替代端子试装版待验证后单独发布。
+仓库包含标定与装配工具的源码、第三方资源、使用说明和离线验证程序，以及零位标定支架的 STL 打印文件（不含支架 STEP）、颈部连接板的可编辑 PCB 和板级 STEP。支架保留原设计，已知配合问题和来源说明见其目录。颈部板最新收录 D0.8.3 四层排母版，同时保留 D0.8.1 原配胶壳短线穿孔焊接版。
 
 ## Orange Pi Zero 3W 固件
 
@@ -96,7 +96,7 @@ python3 scripts/validate.py
 - 标定工具引用的 Kissqy 参考代码保留其**个人非商业使用许可**；其 3D 模型与 Three.js 分别保留上游模型许可、MIT 许可。
 - 装配工具的 CAD 衍生模型采用 **CC BY-NC-SA 4.0**，保留机械行者Robo、fanhao375 和 Pollen Robotics 的署名。
 - 零位标定支架来自交流群分享，暂无原始发布链接，作者与模型许可尚未确认；其 STL 与模型截图不纳入软件 MIT 许可，详见该目录说明。
-- 颈部板的原创 PCB、简化接线模型、脚本与说明适用 MIT；原配胶壳模型为示意，原厂舵机 CAD 未打包，见 [资料来源](tools/neck-interconnect/d0.8.1/docs/provenance.md)。
+- 颈部板的原创 PCB、简化连接器模型、脚本与说明适用 MIT；原厂舵机 CAD 未打包。D0.8.3 的 KiCad 电容封装／模型适用 CC BY-SA 4.0 及 KiCad 库例外，见 [资料来源与许可](tools/neck-interconnect/d0.8.3/docs/provenance.md)。
 - 不同目录的许可范围见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。MIT 不覆盖上述单独授权的资源，不能将整个下载包理解为统一 MIT 授权。
 
 这是独立社区项目，与 Pollen Robotics、飞特及所引用社区项目无官方隶属或背书关系。现有 [microduck-servo-guide](https://github.com/lxm/microduck-servo-guide) 仓库和在线页面继续保留，新项目统一收录后续工具源码。

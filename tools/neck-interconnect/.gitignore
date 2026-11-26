@@ -4,3 +4,4 @@
 *-backups/
 .history/
 !d0.8.1/fabrication/**/*.zip
+!d0.8.3/fabrication/**/*.zip

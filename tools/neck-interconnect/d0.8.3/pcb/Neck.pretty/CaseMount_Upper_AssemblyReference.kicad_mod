@@ -1,0 +1,98 @@
+(footprint "CaseMount_Upper_AssemblyReference"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "D2 candidate clearance for manufacturer D1.6 pilot. Screw depth/type unverified. H1/H3 include reference-only assembly 3D models.")
+	(property "Reference" "H3"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "f14e6498-786e-4079-b407-03a3633ee33d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "CASE_PILOT_DRAFT"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8f5b8195-0aff-49bb-b03d-d1f5f19e90d4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "298de657-3e73-4603-9911-c913c8b04477")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "eb2d858a-a4c0-421a-8e93-a07064924495")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "MPN" ""
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "723c5bec-fc76-4a9d-940a-2c1579fa1fe9")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" ""
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "41d9bab0-1677-4cda-9bb1-f552cd248ca2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "BOM Comments" "Case pilot coordinates from STEP; fastener depth/type not validated. Reference servo 3D geometry is attached to H1/H3."
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "d97af1f0-236e-48ea-8c33-ddb01a5e9c5d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 2 2)
+		(drill 2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "d036d282-97cd-45d3-a6a1-83939504c747")
+	)
+	(embedded_fonts no)
+	
+)

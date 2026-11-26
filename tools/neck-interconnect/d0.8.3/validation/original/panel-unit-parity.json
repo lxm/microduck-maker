@@ -1,0 +1,91 @@
+{
+  "status": "PASS",
+  "units": [
+    {
+      "unit": 1,
+      "pad_geometry_and_pin_nets_identical": true,
+      "signal_power_and_original_vias_identical_plus_one_GND_stitch": true,
+      "pads": 39,
+      "copper_items": 97
+    },
+    {
+      "unit": 2,
+      "pad_geometry_and_pin_nets_identical": true,
+      "signal_power_and_original_vias_identical_plus_one_GND_stitch": true,
+      "pads": 39,
+      "copper_items": 97
+    },
+    {
+      "unit": 3,
+      "pad_geometry_and_pin_nets_identical": true,
+      "signal_power_and_original_vias_identical_plus_one_GND_stitch": true,
+      "pads": 39,
+      "copper_items": 97
+    },
+    {
+      "unit": 4,
+      "pad_geometry_and_pin_nets_identical": true,
+      "signal_power_and_original_vias_identical_plus_one_GND_stitch": true,
+      "pads": 39,
+      "copper_items": 97
+    },
+    {
+      "unit": 5,
+      "pad_geometry_and_pin_nets_identical": true,
+      "signal_power_and_original_vias_identical_plus_one_GND_stitch": true,
+      "pads": 39,
+      "copper_items": 97
+    },
+    {
+      "unit": 6,
+      "pad_geometry_and_pin_nets_identical": true,
+      "signal_power_and_original_vias_identical_plus_one_GND_stitch": true,
+      "pads": 39,
+      "copper_items": 97
+    }
+  ],
+  "source_sha256": "6e83db6b5f807bea309b8cfd078973c16aa9197fa34370b4dfdf3016c42a44e8",
+  "panel_sha256": "df50def45b34232ef2b028cd2a8df77c4c8ada1a5ec78a35e398868858374ebc",
+  "duplicate_uuids": 0,
+  "expected_drill_counts": [
+    {
+      "type": "NPTH",
+      "diameter_mm": 0.55,
+      "count": 144
+    },
+    {
+      "type": "NPTH",
+      "diameter_mm": 2.0,
+      "count": 28
+    },
+    {
+      "type": "PTH",
+      "diameter_mm": 0.4,
+      "count": 126
+    },
+    {
+      "type": "PTH",
+      "diameter_mm": 0.45,
+      "count": 72
+    },
+    {
+      "type": "PTH",
+      "diameter_mm": 0.5,
+      "count": 18
+    },
+    {
+      "type": "PTH",
+      "diameter_mm": 0.7,
+      "count": 72
+    },
+    {
+      "type": "PTH",
+      "diameter_mm": 0.85,
+      "count": 36
+    }
+  ],
+  "drill_total": 496,
+  "trust_summary": {
+    "high_confidence": "Native single-board geometry and pin/net cross-comparison; no physical plug mating claim."
+  }
+}

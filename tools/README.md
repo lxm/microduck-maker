@@ -7,6 +7,6 @@
 | [servo-guide](servo-guide/README.md) | 舵机编号与装配对照 | `python3 -m http.server 8772 --bind 127.0.0.1 --directory tools/servo-guide/site` | 纯查看 |
 | [zero-fixture](zero-fixture/README.md) | 零位标定支架：6 件 STL、装配参考和打印说明 | 下载 STL，按毫米、100% 比例交给代打商家 | 实体定位工装，不发送控制命令 |
 | [silicone-sole-mold](silicone-sole-mold/README.md) | 硅胶脚底 V7 四种加厚方式试验模（正在尝试中） | 按对应版本核对尺寸，逐双配胶、压盖与脱模 | V1 原尺寸版已翻车，需皮筋兜住；本次硅胶很防滑，A–D 四版等待实验 |
-| [neck-interconnect](neck-interconnect/README.md) | D0.8.1 颈部连接板：原配胶壳短线穿孔焊接、PCB、板级 3D 与打板文件 | 打开 KiCad 工程；按说明试装接线，制造 ZIP 可直接上传 | 实体连接板，未完成实物验收 |
+| [neck-interconnect](neck-interconnect/README.md) | D0.8.3 四层排母颈部板、PCB、板级 3D、单板／六联 Gerber、BOM 与坐标；保留 D0.8.1 焊线版 | 打开 KiCad 工程；按对应版本装配，制造 ZIP 可直接上传 | PCB 已由维护者确认；C1 完整型号与独立负载温升记录待补 |
 
 命令从仓库根目录执行。每个工具有自己的 README、来源与许可说明。工具之间不共享实机连接、标定记录或配置。

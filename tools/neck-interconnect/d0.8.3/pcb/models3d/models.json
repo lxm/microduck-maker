@@ -1,0 +1,42 @@
+{
+  "revision": "D0.8.3",
+  "models": [
+    {
+      "ref": "C1",
+      "model": "${KIPRJMOD}/models3d/CP_7343_43_Kemet_X.step",
+      "side": "F.Cu"
+    },
+    {
+      "ref": "J2",
+      "model": "${KIPRJMOD}/models3d/Hanxia_C46061726_H6p35_reference.step",
+      "side": "B.Cu"
+    },
+    {
+      "ref": "J5",
+      "model": "${KIPRJMOD}/models3d/A2007WV_3P.step",
+      "side": "B.Cu"
+    },
+    {
+      "ref": "J6",
+      "model": "${KIPRJMOD}/models3d/A2007WV_3P.step",
+      "side": "B.Cu"
+    },
+    {
+      "ref": "J4",
+      "model": "${KIPRJMOD}/models3d/Hanxia_C46061726_H6p35_reference.step",
+      "side": "B.Cu"
+    },
+    {
+      "ref": "J1",
+      "model": "${KIPRJMOD}/models3d/Hanxia_C46061726_H6p35_reference.step",
+      "side": "B.Cu"
+    },
+    {
+      "ref": "J3",
+      "model": "${KIPRJMOD}/models3d/Hanxia_C46061726_H6p35_reference.step",
+      "side": "B.Cu"
+    }
+  ],
+  "header_model": "Manufacturer-dimension external envelope; aperture/internal contacts illustrative; physical mating not qualified.",
+  "packaging_note": "Optional manufacturer servo references omitted from public package; PCB geometry and connector model poses unchanged."
+}

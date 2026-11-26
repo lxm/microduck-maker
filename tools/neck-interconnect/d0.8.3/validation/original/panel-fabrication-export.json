@@ -1,0 +1,75 @@
+{
+  "status": "EXPORT_QA_PASS_LOCAL_ONLY_PHYSICAL_FIT_PENDING",
+  "pcb_sha256": "df50def45b34232ef2b028cd2a8df77c4c8ada1a5ec78a35e398868858374ebc",
+  "zip": "fabrication/D0_8_3_4L_6up/MicroDuck_Neck_D0.8.3_4L_OUT1oz_IN0.5oz_6up_94.5x96_TRIAL.zip",
+  "zip_sha256": "c4ae4f67ef9255648a898691e4e1e75fd0a767ee67342af001eeda1a149069a6",
+  "files": [
+    {
+      "name": "MicroDuck_Neck_D0_8_3_4L_6up_94p5x96-B_Cu.gbl",
+      "size_bytes": 335489,
+      "sha256": "12b1404554de1bd8658ad4dc442add16a2a6b8608deb2a03974ff6705968c215"
+    },
+    {
+      "name": "MicroDuck_Neck_D0_8_3_4L_6up_94p5x96-B_Mask.gbs",
+      "size_bytes": 11613,
+      "sha256": "602c0d83ac50ea015c5f56360f75f4ca529ab398c1981b143307e15c49ff014b"
+    },
+    {
+      "name": "MicroDuck_Neck_D0_8_3_4L_6up_94p5x96-B_Silkscreen.gbo",
+      "size_bytes": 168175,
+      "sha256": "5791074ffba42361d220e53ad58fecbdf1e5b3983c566f2440963df8b5b4d00a"
+    },
+    {
+      "name": "MicroDuck_Neck_D0_8_3_4L_6up_94p5x96-Edge_Cuts.gm1",
+      "size_bytes": 15549,
+      "sha256": "9bc7b2e66d86fa5ff3fb1d9ac4f52197f4c56da5d1b94123b55df9ea279a744c"
+    },
+    {
+      "name": "MicroDuck_Neck_D0_8_3_4L_6up_94p5x96-F_Cu.gtl",
+      "size_bytes": 426319,
+      "sha256": "057866c2eb70d5e9f354d8eeb481f418f7c3c29cca6a86d788f9543fd5a111c0"
+    },
+    {
+      "name": "MicroDuck_Neck_D0_8_3_4L_6up_94p5x96-F_Mask.gts",
+      "size_bytes": 10581,
+      "sha256": "5cd12d9b15e1b0db7cef2e2cede9d25f5ec563527d43e4f2ec1068e36836f2e4"
+    },
+    {
+      "name": "MicroDuck_Neck_D0_8_3_4L_6up_94p5x96-F_Silkscreen.gto",
+      "size_bytes": 225937,
+      "sha256": "f0368d5a9d52a893bc47ff9b85b3407990f970c4fbd6f5df59c70327969c67f4"
+    },
+    {
+      "name": "MicroDuck_Neck_D0_8_3_4L_6up_94p5x96-In1_Cu.g1",
+      "size_bytes": 338285,
+      "sha256": "b6c7fd1bf7caa90a3d041f934515ed94f0c7d85a6197325cac20a3ed7ecfd14b"
+    },
+    {
+      "name": "MicroDuck_Neck_D0_8_3_4L_6up_94p5x96-In2_Cu.g2",
+      "size_bytes": 248174,
+      "sha256": "2189e32932f9aebbe1accb960fcd43143d2878b6fddf4b0c8c2b1762181c1e96"
+    },
+    {
+      "name": "MicroDuck_Neck_D0_8_3_4L_6up_94p5x96-NPTH.drl",
+      "size_bytes": 2716,
+      "sha256": "1881cf8599fc4617a96d08bb19e80ff58263e61c0d4aacc17d1f1d1aff8fcb87"
+    },
+    {
+      "name": "MicroDuck_Neck_D0_8_3_4L_6up_94p5x96-PTH.drl",
+      "size_bytes": 4580,
+      "sha256": "8c987feeea17c322ddc0b7a4b1c4fe59e34fc52f3dc4ee594d1ae405abc995ea"
+    },
+    {
+      "name": "MicroDuck_Neck_D0_8_3_4L_6up_94p5x96-job.gbrjob",
+      "size_bytes": 3452,
+      "sha256": "5c7272eca06a95039ef451470878222cc8d1aeb54da2bf2ecc9b31e9a73c41af"
+    }
+  ],
+  "copper_layers": 4,
+  "copper_weight_oz": [
+    1,
+    0.5,
+    0.5,
+    1
+  ]
+}

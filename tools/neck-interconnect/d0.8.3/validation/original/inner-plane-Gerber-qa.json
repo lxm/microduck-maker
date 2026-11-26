@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "package": "single",
+      "layer": "In1.Cu",
+      "expected_native_region_area_mm2": {
+        "/VBUS_SERVO": 650.609731544489
+      },
+      "actual_Gerber_region_area_mm2": {
+        "/VBUS_SERVO": 650.6097315444888
+      },
+      "file_function": "Copper,L2,Inr",
+      "match": true
+    },
+    {
+      "package": "single",
+      "layer": "In2.Cu",
+      "expected_native_region_area_mm2": {
+        "/GND": 664.2158097365985
+      },
+      "actual_Gerber_region_area_mm2": {
+        "/GND": 664.2158097366
+      },
+      "file_function": "Copper,L3,Inr",
+      "match": true
+    },
+    {
+      "package": "6up",
+      "layer": "In1.Cu",
+      "expected_native_region_area_mm2": {
+        "/U3/VBUS_SERVO": 638.208401271832,
+        "/U4/VBUS_SERVO": 638.208390886877,
+        "/U6/VBUS_SERVO": 638.208401271832,
+        "/U2/VBUS_SERVO": 638.208390886874,
+        "/U5/VBUS_SERVO": 638.208390886874,
+        "/U1/VBUS_SERVO": 638.208390886877
+      },
+      "actual_Gerber_region_area_mm2": {
+        "/U3/VBUS_SERVO": 638.2084012718146,
+        "/U4/VBUS_SERVO": 638.2083908868769,
+        "/U6/VBUS_SERVO": 638.2084012718208,
+        "/U2/VBUS_SERVO": 638.2083908868784,
+        "/U5/VBUS_SERVO": 638.2083908868689,
+        "/U1/VBUS_SERVO": 638.208390886875
+      },
+      "file_function": "Copper,L2,Inr",
+      "match": true
+    },
+    {
+      "package": "6up",
+      "layer": "In2.Cu",
+      "expected_native_region_area_mm2": {
+        "/U5/GND": 651.5270942112,
+        "/U6/GND": 651.527104936585,
+        "/U2/GND": 651.5270942112,
+        "/U1/GND": 651.5270942112015,
+        "/U3/GND": 651.527104936585,
+        "/U4/GND": 651.5270942112015
+      },
+      "actual_Gerber_region_area_mm2": {
+        "/U5/GND": 651.5270942112012,
+        "/U6/GND": 651.5271049365851,
+        "/U2/GND": 651.5270942112078,
+        "/U1/GND": 651.5270942112069,
+        "/U3/GND": 651.5271049365826,
+        "/U4/GND": 651.5270942112004
+      },
+      "file_function": "Copper,L3,Inr",
+      "match": true
+    }
+  ],
+  "scope": "Actual plot-region net attributes and polygon areas compared with native zone fills; separate flash/drill/clearance checks apply."
+}

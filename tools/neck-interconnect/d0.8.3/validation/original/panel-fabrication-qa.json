@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "checks": {
+    "F.Cu_flash_centres_match_native": true,
+    "In1.Cu_flash_centres_match_native": true,
+    "In2.Cu_flash_centres_match_native": true,
+    "B.Cu_flash_centres_match_native": true,
+    "F.Mask_flash_centres_match_native": true,
+    "B.Mask_flash_centres_match_native": true,
+    "all_drill_centres_diameters_and_plating_match_native": true,
+    "expected_drill_total": true,
+    "nominal_edge_boundary": true,
+    "complete_copper_mask_silk_outline_job_and_drill_layers": true,
+    "zip_integrity": true,
+    "zip_matches_verified_files": true,
+    "native_DRC": true
+  },
+  "flash_counts": {
+    "F.Cu": 336,
+    "In1.Cu": 324,
+    "In2.Cu": 324,
+    "B.Cu": 396,
+    "F.Mask": 310,
+    "B.Mask": 370
+  },
+  "drill_total": 496,
+  "bounds_mm": [
+    0.0,
+    -96.0,
+    94.5,
+    0.0
+  ],
+  "mismatch": {},
+  "zip_sha256": "c4ae4f67ef9255648a898691e4e1e75fd0a767ee67342af001eeda1a149069a6",
+  "trust_summary": {
+    "high_confidence": "Native DRC and actual exported copper/mask flash centres and Excellon hole coordinates, diameters and plating; ZIP contents match",
+    "pending": "Physical servo/harness polarity, wire fit and strain relief, current and temperature tests"
+  }
+}

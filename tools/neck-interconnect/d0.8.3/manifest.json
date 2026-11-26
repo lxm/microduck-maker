@@ -1,0 +1,551 @@
+{
+  "revision": "D0.8.3",
+  "date": "2026-11-26",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 3700,
+      "sha256": "6509377d0014398c984de371ef8f5cd3ab3e574564f818958c46237cc225e172"
+    },
+    {
+      "path": "bom.csv",
+      "bytes": 2671,
+      "sha256": "ce3e6287c5ff99216e35170777e4c5e76201e1488ba5aca27bc3c328162e9d9c"
+    },
+    {
+      "path": "design.json",
+      "bytes": 3144,
+      "sha256": "01024affd71e75afd3817325c452791294f8c870c471f531f00900208a61b85c"
+    },
+    {
+      "path": "docs/assembly.md",
+      "bytes": 2684,
+      "sha256": "f938dbe62332dc8f342cc16d350b604db23d40e33fa133e7b97301a0a60f7c69"
+    },
+    {
+      "path": "docs/current-back.png",
+      "bytes": 70969,
+      "sha256": "c02b7690a44b559cc94038e8d2b7a8bfe48756c9eb2aa527539fa58715e4dd01"
+    },
+    {
+      "path": "docs/current-front.png",
+      "bytes": 104557,
+      "sha256": "5d277410db4f65e1f3a264575a8ef8b8b459a888436f1038a4d0fd2ea6977e07"
+    },
+    {
+      "path": "docs/fabrication.md",
+      "bytes": 2976,
+      "sha256": "f5908f4da9973cd16dc200ba50168193242d49e3ca72dc92d345c4c41656d501"
+    },
+    {
+      "path": "docs/j5-j6-model-isometric.png",
+      "bytes": 724393,
+      "sha256": "1c826172a3d438e03846412a2dad95afd7b61fda1f6287784835a0729c8feaf4"
+    },
+    {
+      "path": "docs/provenance.md",
+      "bytes": 3018,
+      "sha256": "423e88c57fd3eb4826dfce43006a5d8406bbc30a6ad874587454dba27ebe6217"
+    },
+    {
+      "path": "docs/selected-th-back.png",
+      "bytes": 352445,
+      "sha256": "71401e3cdd55e186ee6c6e6a8d50d62a6e4d3c29df8e904cf2f1f5a4e7e5149b"
+    },
+    {
+      "path": "docs/selected-th-front.png",
+      "bytes": 327527,
+      "sha256": "91e65d509569e187b42b337fcf9e86ddfd9daef56313752a33e7727b4ca5c8d7"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_6up/MicroDuck_Neck_D0.8.3_4L_OUT1oz_IN0.5oz_6up_94.5x96_TRIAL.zip",
+      "bytes": 402216,
+      "sha256": "c4ae4f67ef9255648a898691e4e1e75fd0a767ee67342af001eeda1a149069a6"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_6up/MicroDuck_Neck_D0_8_3_4L_6up_94p5x96.kicad_pcb",
+      "bytes": 2016372,
+      "sha256": "df50def45b34232ef2b028cd2a8df77c4c8ada1a5ec78a35e398868858374ebc"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_6up/MicroDuck_Neck_D0_8_3_4L_6up_94p5x96.kicad_pro",
+      "bytes": 9630,
+      "sha256": "8c0864bd5dd325b86cb7f5d6e1c56334269d39d3dfb1cd8d7e34a44985b1a396"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_6up/gerbers/MicroDuck_Neck_D0_8_3_4L_6up_94p5x96-B_Cu.gbl",
+      "bytes": 335489,
+      "sha256": "12b1404554de1bd8658ad4dc442add16a2a6b8608deb2a03974ff6705968c215"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_6up/gerbers/MicroDuck_Neck_D0_8_3_4L_6up_94p5x96-B_Mask.gbs",
+      "bytes": 11613,
+      "sha256": "602c0d83ac50ea015c5f56360f75f4ca529ab398c1981b143307e15c49ff014b"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_6up/gerbers/MicroDuck_Neck_D0_8_3_4L_6up_94p5x96-B_Silkscreen.gbo",
+      "bytes": 168175,
+      "sha256": "5791074ffba42361d220e53ad58fecbdf1e5b3983c566f2440963df8b5b4d00a"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_6up/gerbers/MicroDuck_Neck_D0_8_3_4L_6up_94p5x96-Edge_Cuts.gm1",
+      "bytes": 15549,
+      "sha256": "9bc7b2e66d86fa5ff3fb1d9ac4f52197f4c56da5d1b94123b55df9ea279a744c"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_6up/gerbers/MicroDuck_Neck_D0_8_3_4L_6up_94p5x96-F_Cu.gtl",
+      "bytes": 426319,
+      "sha256": "057866c2eb70d5e9f354d8eeb481f418f7c3c29cca6a86d788f9543fd5a111c0"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_6up/gerbers/MicroDuck_Neck_D0_8_3_4L_6up_94p5x96-F_Mask.gts",
+      "bytes": 10581,
+      "sha256": "5cd12d9b15e1b0db7cef2e2cede9d25f5ec563527d43e4f2ec1068e36836f2e4"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_6up/gerbers/MicroDuck_Neck_D0_8_3_4L_6up_94p5x96-F_Silkscreen.gto",
+      "bytes": 225937,
+      "sha256": "f0368d5a9d52a893bc47ff9b85b3407990f970c4fbd6f5df59c70327969c67f4"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_6up/gerbers/MicroDuck_Neck_D0_8_3_4L_6up_94p5x96-In1_Cu.g1",
+      "bytes": 338285,
+      "sha256": "b6c7fd1bf7caa90a3d041f934515ed94f0c7d85a6197325cac20a3ed7ecfd14b"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_6up/gerbers/MicroDuck_Neck_D0_8_3_4L_6up_94p5x96-In2_Cu.g2",
+      "bytes": 248174,
+      "sha256": "2189e32932f9aebbe1accb960fcd43143d2878b6fddf4b0c8c2b1762181c1e96"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_6up/gerbers/MicroDuck_Neck_D0_8_3_4L_6up_94p5x96-NPTH.drl",
+      "bytes": 2716,
+      "sha256": "1881cf8599fc4617a96d08bb19e80ff58263e61c0d4aacc17d1f1d1aff8fcb87"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_6up/gerbers/MicroDuck_Neck_D0_8_3_4L_6up_94p5x96-PTH.drl",
+      "bytes": 4580,
+      "sha256": "8c987feeea17c322ddc0b7a4b1c4fe59e34fc52f3dc4ee594d1ae405abc995ea"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_6up/gerbers/MicroDuck_Neck_D0_8_3_4L_6up_94p5x96-job.gbrjob",
+      "bytes": 3452,
+      "sha256": "5c7272eca06a95039ef451470878222cc8d1aeb54da2bf2ecc9b31e9a73c41af"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_6up/下单参数.txt",
+      "bytes": 255,
+      "sha256": "d481abbceb361064e738bdef0ef1953d17e26613d8ee8b8c42fe5f91758f8e14"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_single/MicroDuck_Neck_D0.8.3_4L_OUT1oz_IN0.5oz_single_25.5x40_TRIAL.zip",
+      "bytes": 72842,
+      "sha256": "30b8d5b41ddd3706bd589258825e246d9341d4d5ce2c74545490bb5d055c6a9f"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_single/MicroDuck_Neck_D0_8_3_4L_single_25p5x40.kicad_pcb",
+      "bytes": 320047,
+      "sha256": "b3dd31f453d2bca43bad1b33467f388f462b7152c71d17113240d12a3cfef1f6"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_single/MicroDuck_Neck_D0_8_3_4L_single_25p5x40.kicad_pro",
+      "bytes": 9745,
+      "sha256": "0ae0408dcaf518ceb87512f032fd4a5b7d4765f35caea9b07325ba83efbb95ca"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_single/fp-lib-table",
+      "bytes": 152,
+      "sha256": "03e1eb3f3b491af86c34892bf24d53f92d40214b026216b72af2d95cc18a38c6"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_single/gerbers/MicroDuck_Neck_D0_8_3_4L_single_25p5x40-B_Cu.gbl",
+      "bytes": 54583,
+      "sha256": "a0b2cef47e83753754a5f89eee0227c042d59214809e86cf7e4f891436349717"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_single/gerbers/MicroDuck_Neck_D0_8_3_4L_single_25p5x40-B_Mask.gbs",
+      "bytes": 1785,
+      "sha256": "beee88aa04f821cb930004f21436e62672f52b24caba88012f3e9097e1993dfb"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_single/gerbers/MicroDuck_Neck_D0_8_3_4L_single_25p5x40-B_Silkscreen.gbo",
+      "bytes": 27332,
+      "sha256": "84415a34cef501ff24b81718c34cc57e8874b90f711641376dffe0280af42c7a"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_single/gerbers/MicroDuck_Neck_D0_8_3_4L_single_25p5x40-Edge_Cuts.gm1",
+      "bytes": 1232,
+      "sha256": "a98867cbc7eaa62a7f6aaf8c46f04c5bf3cc26633fccc50b70931f1dc6232c2f"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_single/gerbers/MicroDuck_Neck_D0_8_3_4L_single_25p5x40-F_Cu.gtl",
+      "bytes": 66527,
+      "sha256": "0e97873ded706a41e98fe9771ae4c8f98db7f6e81d1cd7ef12392a4dfe582310"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_single/gerbers/MicroDuck_Neck_D0_8_3_4L_single_25p5x40-F_Mask.gts",
+      "bytes": 2139,
+      "sha256": "43d5add31a4f98a36d3a0db917f82692f59bab090731c2708adf311676909ded"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_single/gerbers/MicroDuck_Neck_D0_8_3_4L_single_25p5x40-F_Silkscreen.gto",
+      "bytes": 30990,
+      "sha256": "fcfa43a0590d9dab671e5ad63b050a8ccf983e5c992f2f33935ff6a950a82779"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_single/gerbers/MicroDuck_Neck_D0_8_3_4L_single_25p5x40-In1_Cu.g1",
+      "bytes": 57035,
+      "sha256": "5c64e864082bbb98218af376ba99b84c0da64e504a7c2e63a66e5a1e3199eca3"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_single/gerbers/MicroDuck_Neck_D0_8_3_4L_single_25p5x40-In2_Cu.g2",
+      "bytes": 40766,
+      "sha256": "f780464fde7d21b03ebcde5893d78179003d7ffbf3d83cefb66aad306c560509"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_single/gerbers/MicroDuck_Neck_D0_8_3_4L_single_25p5x40-NPTH.drl",
+      "bytes": 374,
+      "sha256": "e33be994183e5657d747e983b1fa108eaebd9dd2b87a6f41a4d3deb963042fea"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_single/gerbers/MicroDuck_Neck_D0_8_3_4L_single_25p5x40-PTH.drl",
+      "bytes": 1179,
+      "sha256": "7a670b6c1a24a0024197464559ba5cc9fa687ae7a609c510a331f4c706a721b1"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_single/gerbers/MicroDuck_Neck_D0_8_3_4L_single_25p5x40-job.gbrjob",
+      "bytes": 3482,
+      "sha256": "96ca2fee2671825864dadef1c63b51c050f8960da6a8714de7761e904b250609"
+    },
+    {
+      "path": "fabrication/D0_8_3_4L_single/下单参数.txt",
+      "bytes": 200,
+      "sha256": "db961216feae327a6db36037a2950adbc8e0bbd8691bf2e89527527e7f5dc029"
+    },
+    {
+      "path": "fabrication/assembly_D0_8_3_4L_20261113/6up/BOM.csv",
+      "bytes": 2918,
+      "sha256": "c4dd8f9e5c59cc5d8c03c28b209d4dfdce70dbf99831db139a3e4fc6607a9ac2"
+    },
+    {
+      "path": "fabrication/assembly_D0_8_3_4L_20261113/6up/BOM_J1-J6.csv",
+      "bytes": 2609,
+      "sha256": "9cfcff667edcb51f52e711f2a21f50580aa31f4bb562fe6573e7560b0ffc639b"
+    },
+    {
+      "path": "fabrication/assembly_D0_8_3_4L_20261113/6up/CPL.csv",
+      "bytes": 1940,
+      "sha256": "66beeb6a86fec4f360feb6f65bb1720f1b9f2c0cac9719c6a70494a42e11f72b"
+    },
+    {
+      "path": "fabrication/assembly_D0_8_3_4L_20261113/6up/CPL_J1-J6.csv",
+      "bytes": 1694,
+      "sha256": "8e4610b94daf29d7c8649e4b937cdc3c100a5cad806a6e5a9896d982c18bf6a4"
+    },
+    {
+      "path": "fabrication/assembly_D0_8_3_4L_20261113/6up/KiCad_positions_source.csv",
+      "bytes": 2803,
+      "sha256": "6516bfca11be3b45596ff1397e759a351a325e2f004d4a702bbb256a89514347"
+    },
+    {
+      "path": "fabrication/assembly_D0_8_3_4L_20261113/6up/assembly_details.csv",
+      "bytes": 4589,
+      "sha256": "2981ef0c4d66bf56f2d4215a552c47bebed1fd9869328582d9e4e8133c57dbab"
+    },
+    {
+      "path": "fabrication/assembly_D0_8_3_4L_20261113/MicroDuck_Neck_D0.8.3_4L_6up_BOM_CPL_20261113.zip",
+      "bytes": 4994,
+      "sha256": "1f8bf647aa6f77ceec53cdd2ada97d40e7ca47175739d9091f33d301ef470107"
+    },
+    {
+      "path": "fabrication/assembly_D0_8_3_4L_20261113/MicroDuck_Neck_D0.8.3_4L_single_BOM_CPL_20261113.zip",
+      "bytes": 3937,
+      "sha256": "70b2a547dd58494f517678b601b9063f619b2e879646d5a583312a5be4755659"
+    },
+    {
+      "path": "fabrication/assembly_D0_8_3_4L_20261113/schematic_BOM_source.csv",
+      "bytes": 2801,
+      "sha256": "250459c389a7a77985c93cfcf3c646c5176abef9abb76afa942c6de598f4c734"
+    },
+    {
+      "path": "fabrication/assembly_D0_8_3_4L_20261113/single/BOM.csv",
+      "bytes": 2673,
+      "sha256": "40b056c0e94413bcfb97f211e684457fa210adfbd09c850dc4a149765ba9084e"
+    },
+    {
+      "path": "fabrication/assembly_D0_8_3_4L_20261113/single/BOM_J1-J6.csv",
+      "bytes": 2399,
+      "sha256": "9b6daf226a723832812b1aeb111053877a10b664e7c538b54785276515c16c04"
+    },
+    {
+      "path": "fabrication/assembly_D0_8_3_4L_20261113/single/CPL.csv",
+      "bytes": 332,
+      "sha256": "2691deb8fb193031540639716f6c47736c18339976f9fc92ef11f665b970dd24"
+    },
+    {
+      "path": "fabrication/assembly_D0_8_3_4L_20261113/single/CPL_J1-J6.csv",
+      "bytes": 294,
+      "sha256": "7fc28b4b887b64dc2b758682ca09965385cea7baa0ac6de8eaf1fb9b9a8c70d3"
+    },
+    {
+      "path": "fabrication/assembly_D0_8_3_4L_20261113/single/KiCad_positions_source.csv",
+      "bytes": 587,
+      "sha256": "bbe1fcad61bfc2efdd3a33f38b5e55ebf6abb30fcd368243c44d52309e6b6be9"
+    },
+    {
+      "path": "fabrication/assembly_D0_8_3_4L_20261113/single/assembly_details.csv",
+      "bytes": 823,
+      "sha256": "317fe50c912e250198f27d6ba017f859912c3423f419bf32b191948a9b6df46e"
+    },
+    {
+      "path": "licenses/CC-BY-SA-4.0.txt",
+      "bytes": 20138,
+      "sha256": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    },
+    {
+      "path": "licenses/KICAD-LIBRARY-LICENSE.md",
+      "bytes": 2101,
+      "sha256": "45d2bce75e5a4208f5afb01b8fb2c406e700371c4fe2b5f5cd5c443d46db4d8f"
+    },
+    {
+      "path": "mechanical/MicroDuck_Neck_D0_8_3_4L_PCB_only.step",
+      "bytes": 3082236,
+      "sha256": "e4996fceceea7c8c3d5b2d40eec3ee32e2a632253abe34b6c288dde041d4b15f"
+    },
+    {
+      "path": "mechanical/panel-6up-geometry.json",
+      "bytes": 35492,
+      "sha256": "7ea5c4855e1112aa192652021dea162720e6abbec23801a94ac5a0a94cb574bc"
+    },
+    {
+      "path": "mechanical/panel-6up-manufacturing-geometry.json",
+      "bytes": 58573,
+      "sha256": "40cdfad0235bd8137d1abe3c688e1134dfd0655c3d213938837ade7bd783f531"
+    },
+    {
+      "path": "pcb/Neck.kicad_sym",
+      "bytes": 9086,
+      "sha256": "988d9a01d8759771a18a050a7dedb41cc89decd5b606293a01129cc4a03d6c30"
+    },
+    {
+      "path": "pcb/Neck.pretty/CJT_A2007WV_3P.kicad_mod",
+      "bytes": 3396,
+      "sha256": "f316d63eaae4950baf7180787bac534f98db4db24d6e798b96c0b5a0f54ab0de"
+    },
+    {
+      "path": "pcb/Neck.pretty/CP_EIA-7343-43_Kemet-X_HandSolder.kicad_mod",
+      "bytes": 4659,
+      "sha256": "2163d83b3c288bd2395c21044877cc7325e23e87277b17e9f034fcdb93f7a094"
+    },
+    {
+      "path": "pcb/Neck.pretty/CaseMount_D2.kicad_mod",
+      "bytes": 1936,
+      "sha256": "b5c5ec9b4cda536f295ea13c577bdf1e7cafd92d721b6a31fdc6546ce43c8fe8"
+    },
+    {
+      "path": "pcb/Neck.pretty/CaseMount_Lower_AssemblyReference.kicad_mod",
+      "bytes": 1959,
+      "sha256": "ad34dc956d08664bb721b065c255810e803cf5343a783366458632b73ede8a62"
+    },
+    {
+      "path": "pcb/Neck.pretty/CaseMount_Upper_AssemblyReference.kicad_mod",
+      "bytes": 1959,
+      "sha256": "d1aa912ca4d2d009129c08610288b8bc85d7400b95e5180f67aabde0962f6d4f"
+    },
+    {
+      "path": "pcb/Neck.pretty/Dual_TH_SMT_J1.kicad_mod",
+      "bytes": 4387,
+      "sha256": "d08811dc1a8391408a1e637eae1c74fad84c5dc66e39f9e9c64ffbdcdf7d4242"
+    },
+    {
+      "path": "pcb/Neck.pretty/Dual_TH_SMT_J2.kicad_mod",
+      "bytes": 4388,
+      "sha256": "d2968325099ed340bf4cf258450709ddfce761eebd8703784d84d980faf9696e"
+    },
+    {
+      "path": "pcb/Neck.pretty/Dual_TH_SMT_J3.kicad_mod",
+      "bytes": 4387,
+      "sha256": "4720b77de42b9c301421708618b7b71a357a6a168408c3f69a4cacba1357fb10"
+    },
+    {
+      "path": "pcb/Neck.pretty/Dual_TH_SMT_J4.kicad_mod",
+      "bytes": 4388,
+      "sha256": "b4dbac34a66a21548c11a271be04ff37fd4153260392604beedbae1cb29de1d4"
+    },
+    {
+      "path": "pcb/Neck.pretty/TP_PTH_1p8.kicad_mod",
+      "bytes": 1752,
+      "sha256": "7d577291971ffeb5ac38a660316a8097f6d08d4dbdb95986972981ab2dfd50b5"
+    },
+    {
+      "path": "pcb/components.json",
+      "bytes": 3111,
+      "sha256": "03cf43469461f5296929ab19af9c4013808bdbde435009d9b32faf4634788a0f"
+    },
+    {
+      "path": "pcb/fp-lib-table",
+      "bytes": 142,
+      "sha256": "73a3e5dc85f76cefa999a6c8b21d3193acf2b3fc8fa79965da36f5c6b9d49b97"
+    },
+    {
+      "path": "pcb/models3d/A2007WV_3P.step",
+      "bytes": 64691,
+      "sha256": "ad2daec779d53d5cdbdfa97045b463f4af4999733ee39ec2f3c62a5e174697d8"
+    },
+    {
+      "path": "pcb/models3d/CP_7343_43_Kemet_X.step",
+      "bytes": 171987,
+      "sha256": "6df0b66df244026544264f9a5fd03c989c2dc4c86a42c5fef64c730425f0fd9a"
+    },
+    {
+      "path": "pcb/models3d/Hanxia_C46061726_H6p35_reference.step",
+      "bytes": 45580,
+      "sha256": "c9ff21dd0cd75b459c075aabd56f89dba31242600aa8df24d0a7aa9edd0145dd"
+    },
+    {
+      "path": "pcb/models3d/header-reference.json",
+      "bytes": 428,
+      "sha256": "5137ec1a8119997b059dca4d1b5fe03180bfb6d2fddc772ae886c901ba236731"
+    },
+    {
+      "path": "pcb/models3d/models.json",
+      "bytes": 1173,
+      "sha256": "7ce9a914b438ec561235552a022845af6dc81c165f770efbd3f055be0a719798"
+    },
+    {
+      "path": "pcb/neck_D0.kicad_pcb",
+      "bytes": 319948,
+      "sha256": "64d27479e72f527a912a1b8a5f1a539106627e973dc1ce9ed6e044a439e63fcd"
+    },
+    {
+      "path": "pcb/neck_D0.kicad_pro",
+      "bytes": 9745,
+      "sha256": "0ae0408dcaf518ceb87512f032fd4a5b7d4765f35caea9b07325ba83efbb95ca"
+    },
+    {
+      "path": "pcb/neck_D0.kicad_sch",
+      "bytes": 34913,
+      "sha256": "369feba6231c613005626dd12c75473f7912258f55c81d55691471801b3bd4ba"
+    },
+    {
+      "path": "pcb/neck_D0_8_3_4L_bare_view.kicad_pcb",
+      "bytes": 318818,
+      "sha256": "1cb682efbce1478d72f88afe06072ab73a933c53ddddd6215d751ec142428372"
+    },
+    {
+      "path": "pcb/neck_D0_8_3_4L_bare_view.kicad_pro",
+      "bytes": 9745,
+      "sha256": "0ae0408dcaf518ceb87512f032fd4a5b7d4765f35caea9b07325ba83efbb95ca"
+    },
+    {
+      "path": "pcb/neck_D0_8_3_4L_no_servos.kicad_pcb",
+      "bytes": 319944,
+      "sha256": "601cba51bb3c32758e5b047b08c25176611e6958a77d7f52bde85c6e111797df"
+    },
+    {
+      "path": "pcb/neck_D0_8_3_4L_no_servos.kicad_pro",
+      "bytes": 9745,
+      "sha256": "0ae0408dcaf518ceb87512f032fd4a5b7d4765f35caea9b07325ba83efbb95ca"
+    },
+    {
+      "path": "pcb/pad-map.json",
+      "bytes": 8900,
+      "sha256": "35fbb6be0fadfb050013cf580195d630457d8e53b3eccef9988110ad3e3033ea"
+    },
+    {
+      "path": "pcb/sym-lib-table",
+      "bytes": 146,
+      "sha256": "b451650c739470422616113df0b5da075b6933c36a07d5a9798e08d8ca308d3e"
+    },
+    {
+      "path": "source-manifest.json",
+      "bytes": 38698,
+      "sha256": "edc19c9627532b8642fbc8c4af6bd330873c32968c2ee5e1185c5af1440fc2aa"
+    },
+    {
+      "path": "validation/original/erc.json",
+      "bytes": 980,
+      "sha256": "31de03dac4e0ff4e86c4311b6a82094be3a687645544bb20f4bc7270b53a0dc4"
+    },
+    {
+      "path": "validation/original/exported-port-legends.json",
+      "bytes": 460,
+      "sha256": "61e02e56d01feee6cdcdabb9f132866fb7bdd37b9cca49012abffa5dd72ee090"
+    },
+    {
+      "path": "validation/original/four-layer-drc.json",
+      "bytes": 1064,
+      "sha256": "f1f37530852730c920820a0de033db5d8ee7c79574ec22bd8588edb75290e499"
+    },
+    {
+      "path": "validation/original/four-layer-verification.json",
+      "bytes": 3722,
+      "sha256": "5e6fc0bcb7a644cf4aca2c78ede5587baa67704feb048ecd0e55be9b9a9fc784"
+    },
+    {
+      "path": "validation/original/inner-plane-Gerber-qa.json",
+      "bytes": 2210,
+      "sha256": "65805a3927efa6b469a8bd6516d6d914aecf8cee893ddd5c8fa5e6aea06c8015"
+    },
+    {
+      "path": "validation/original/j5-j6-exported-3d.json",
+      "bytes": 6607,
+      "sha256": "5a294f20052e5e411e775462b8f35f7c0f01eafb4cb3ff0d3d77ab7690af0b36"
+    },
+    {
+      "path": "validation/original/panel-drc.json",
+      "bytes": 1093,
+      "sha256": "7be6c10c753f068566e8083f840166dccdc5350cb510ef487076c90be073e84a"
+    },
+    {
+      "path": "validation/original/panel-fabrication-export.json",
+      "bytes": 2695,
+      "sha256": "a47f8afdd09989bc293b3fc969de30cb03af2eac7143bb069508a046ac87cf88"
+    },
+    {
+      "path": "validation/original/panel-fabrication-qa.json",
+      "bytes": 1221,
+      "sha256": "c0b881e5faf2e1eec73d9cae829c8f0376215b3eb1260e3e31984b6e894e0d93"
+    },
+    {
+      "path": "validation/original/panel-unit-parity.json",
+      "bytes": 2186,
+      "sha256": "22553b30a2f8ead2de749ad11b78cba2675b9fca7768c80a0c0855f4bc767740"
+    },
+    {
+      "path": "validation/original/single-fab-drc.json",
+      "bytes": 1096,
+      "sha256": "dd5af51a0e61aff3664b47596ff2d101083a583f2dafc67cddce97afc80bc737"
+    },
+    {
+      "path": "validation/original/single-fabrication-export.json",
+      "bytes": 1312,
+      "sha256": "b546865093b6e964451825700657677cf1be7fe883b1fa627eda8ef7426d090b"
+    },
+    {
+      "path": "validation/original/single-fabrication-qa.json",
+      "bytes": 1214,
+      "sha256": "b70077718955c9aa773c41f465ed9f229b7cbaa0f00702db2d7a9ba39ef988d0"
+    },
+    {
+      "path": "validation/package-preservation.json",
+      "bytes": 1265,
+      "sha256": "83b20b6891bdde64133ae5a700f998146b911ded002aa8789641f8e33c861042"
+    },
+    {
+      "path": "validation/packaged-drc.json",
+      "bytes": 1064,
+      "sha256": "a516a9dc75a06645995ace3af7c78dfdaf83d8cefac3f960fda7dd844b7b920f"
+    },
+    {
+      "path": "validation/packaged-erc.json",
+      "bytes": 980,
+      "sha256": "2cb2f25747c3d9b42622898a7704d521b1f3aa2174e48f7550e957e3c61a4413"
+    },
+    {
+      "path": "validation/publication-checks.json",
+      "bytes": 946,
+      "sha256": "1953df5313e57d4134a48b979d7dbb6ac38c18f4adc904c195b25ccf214be12e"
+    }
+  ]
+}

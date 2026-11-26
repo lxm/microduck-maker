@@ -1,0 +1,170 @@
+[
+  {
+    "ref": "TP1",
+    "value": "DATA",
+    "footprint": "Neck:TP_PTH_1p8",
+    "side": "F.Cu",
+    "position_native_mm": [
+      101.3,
+      130.5
+    ],
+    "MPN": "",
+    "LCSC": ""
+  },
+  {
+    "ref": "H3",
+    "value": "CASE_PILOT_DRAFT",
+    "footprint": "Neck:CaseMount_Upper_AssemblyReference",
+    "side": "F.Cu",
+    "position_native_mm": [
+      108.0,
+      122.5
+    ],
+    "MPN": "",
+    "LCSC": ""
+  },
+  {
+    "ref": "TP3",
+    "value": "GND",
+    "footprint": "Neck:TP_PTH_1p8",
+    "side": "F.Cu",
+    "position_native_mm": [
+      103.0,
+      120.7
+    ],
+    "MPN": "",
+    "LCSC": ""
+  },
+  {
+    "ref": "H2",
+    "value": "CASE_PILOT_DRAFT",
+    "footprint": "Neck:CaseMount_D2",
+    "side": "F.Cu",
+    "position_native_mm": [
+      92.0,
+      127.5
+    ],
+    "MPN": "",
+    "LCSC": ""
+  },
+  {
+    "ref": "TP2",
+    "value": "VBUS_SERVO",
+    "footprint": "Neck:TP_PTH_1p8",
+    "side": "F.Cu",
+    "position_native_mm": [
+      97.0,
+      120.7
+    ],
+    "MPN": "",
+    "LCSC": ""
+  },
+  {
+    "ref": "H1",
+    "value": "CASE_PILOT_DRAFT",
+    "footprint": "Neck:CaseMount_Lower_AssemblyReference",
+    "side": "F.Cu",
+    "position_native_mm": [
+      108.0,
+      127.5
+    ],
+    "MPN": "",
+    "LCSC": ""
+  },
+  {
+    "ref": "C1",
+    "value": "1000uF_10V",
+    "footprint": "Neck:CP_EIA-7343-43_Kemet-X_HandSolder",
+    "side": "F.Cu",
+    "position_native_mm": [
+      101.0,
+      125.0
+    ],
+    "MPN": "TBD_NOT_IDENTIFIED_USER_PART",
+    "LCSC": ""
+  },
+  {
+    "ref": "H4",
+    "value": "CASE_PILOT_DRAFT",
+    "footprint": "Neck:CaseMount_D2",
+    "side": "F.Cu",
+    "position_native_mm": [
+      92.0,
+      122.5
+    ],
+    "MPN": "",
+    "LCSC": ""
+  },
+  {
+    "ref": "J2",
+    "value": "DUAL_TH_SMT_3P",
+    "footprint": "Neck:Dual_TH_SMT_J2",
+    "side": "B.Cu",
+    "position_native_mm": [
+      93.3,
+      141.25
+    ],
+    "MPN": "HX PM2.0-1x3P ZC H6.35",
+    "LCSC": "C46061726"
+  },
+  {
+    "ref": "J5",
+    "value": "LOWER_BODY_HARNESS",
+    "footprint": "Neck:CJT_A2007WV_3P",
+    "side": "B.Cu",
+    "position_native_mm": [
+      86.75,
+      130.0
+    ],
+    "MPN": "A2007WV-3P",
+    "LCSC": "C225336"
+  },
+  {
+    "ref": "J6",
+    "value": "HEAD_HARNESS",
+    "footprint": "Neck:CJT_A2007WV_3P",
+    "side": "B.Cu",
+    "position_native_mm": [
+      86.75,
+      120.0
+    ],
+    "MPN": "A2007WV-3P",
+    "LCSC": "C225336"
+  },
+  {
+    "ref": "J4",
+    "value": "DUAL_TH_SMT_3P",
+    "footprint": "Neck:Dual_TH_SMT_J4",
+    "side": "B.Cu",
+    "position_native_mm": [
+      93.3,
+      108.75
+    ],
+    "MPN": "HX PM2.0-1x3P ZC H6.35",
+    "LCSC": "C46061726"
+  },
+  {
+    "ref": "J1",
+    "value": "DUAL_TH_SMT_3P",
+    "footprint": "Neck:Dual_TH_SMT_J1",
+    "side": "B.Cu",
+    "position_native_mm": [
+      106.7,
+      141.25
+    ],
+    "MPN": "HX PM2.0-1x3P ZC H6.35",
+    "LCSC": "C46061726"
+  },
+  {
+    "ref": "J3",
+    "value": "DUAL_TH_SMT_3P",
+    "footprint": "Neck:Dual_TH_SMT_J3",
+    "side": "B.Cu",
+    "position_native_mm": [
+      106.7,
+      108.75
+    ],
+    "MPN": "HX PM2.0-1x3P ZC H6.35",
+    "LCSC": "C46061726"
+  }
+]

@@ -1,0 +1,154 @@
+{
+  "status": "PASS",
+  "revision": "D0.8.3",
+  "variant": "4L_SELECTED_TH_NO_GITHUB",
+  "board_sha256": "6e83db6b5f807bea309b8cfd078973c16aa9197fa34370b4dfdf3016c42a44e8",
+  "source_sha256": "899d8e60d2a4f8f7062e0b9fdb8ddf562314f6a7a6d0047db1865e55df72c307",
+  "checks": {
+    "four_copper_layers": true,
+    "board_outline_unchanged": true,
+    "ALL_pads_holes_positions_sizes_shapes_layers_and_nets_EXACTLY_preserved": true,
+    "ALL_tracks_and_vias_EXACTLY_preserved": true,
+    "footprint_centres_rotations_sides_unchanged": true,
+    "thickness1p6_unchanged": true,
+    "only_github_removed_and_version_silk_updated": true,
+    "no_GitHub_silk": true,
+    "copper35_17p5_17p5_35um": true,
+    "In1.Cu_same_net_solid_plane": true,
+    "In1.Cu_substantial_fill": true,
+    "In2.Cu_same_net_solid_plane": true,
+    "In2.Cu_substantial_fill": true,
+    "J2_selected_part_and_TH_same_B_face": true,
+    "J2_original_TH_and_SMT_pad_counts": true,
+    "J2_D_plus_G": true,
+    "J2_header_reference_model_present": true,
+    "J5_selected_part_and_TH_same_B_face": true,
+    "J5_original_TH_and_SMT_pad_counts": true,
+    "J5_D_plus_G": true,
+    "J6_selected_part_and_TH_same_B_face": true,
+    "J6_original_TH_and_SMT_pad_counts": true,
+    "J6_D_plus_G": true,
+    "J4_selected_part_and_TH_same_B_face": true,
+    "J4_original_TH_and_SMT_pad_counts": true,
+    "J4_D_plus_G": true,
+    "J4_header_reference_model_present": true,
+    "J1_selected_part_and_TH_same_B_face": true,
+    "J1_original_TH_and_SMT_pad_counts": true,
+    "J1_D_plus_G": true,
+    "J1_header_reference_model_present": true,
+    "J3_selected_part_and_TH_same_B_face": true,
+    "J3_original_TH_and_SMT_pad_counts": true,
+    "J3_D_plus_G": true,
+    "J3_header_reference_model_present": true,
+    "mechanical_keepouts_both_inner_layers": true
+  },
+  "inner_plane_filled_area_mm2": {
+    "In1.Cu": 650.609731544489,
+    "In2.Cu": 664.2158097365985
+  },
+  "parts": [
+    {
+      "reference": "J2",
+      "LCSC": "C46061726",
+      "side": "B.Cu",
+      "MPN": "HX PM2.0-1x3P ZC H6.35",
+      "position_mm": [
+        93.3,
+        141.25
+      ],
+      "drills_mm": [
+        0.7,
+        0.0,
+        0.0,
+        0.7,
+        0.7,
+        0.0
+      ]
+    },
+    {
+      "reference": "J5",
+      "LCSC": "C225336",
+      "side": "B.Cu",
+      "MPN": "A2007WV-3P",
+      "position_mm": [
+        86.75,
+        130.0
+      ],
+      "drills_mm": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "reference": "J6",
+      "LCSC": "C225336",
+      "side": "B.Cu",
+      "MPN": "A2007WV-3P",
+      "position_mm": [
+        86.75,
+        120.0
+      ],
+      "drills_mm": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "reference": "J4",
+      "LCSC": "C46061726",
+      "side": "B.Cu",
+      "MPN": "HX PM2.0-1x3P ZC H6.35",
+      "position_mm": [
+        93.3,
+        108.75
+      ],
+      "drills_mm": [
+        0.7,
+        0.0,
+        0.0,
+        0.7,
+        0.7,
+        0.0
+      ]
+    },
+    {
+      "reference": "J1",
+      "LCSC": "C46061726",
+      "side": "B.Cu",
+      "MPN": "HX PM2.0-1x3P ZC H6.35",
+      "position_mm": [
+        106.7,
+        141.25
+      ],
+      "drills_mm": [
+        0.0,
+        0.7,
+        0.7,
+        0.0,
+        0.0,
+        0.7
+      ]
+    },
+    {
+      "reference": "J3",
+      "LCSC": "C46061726",
+      "side": "B.Cu",
+      "MPN": "HX PM2.0-1x3P ZC H6.35",
+      "position_mm": [
+        106.7,
+        108.75
+      ],
+      "drills_mm": [
+        0.0,
+        0.7,
+        0.7,
+        0.0,
+        0.0,
+        0.7
+      ]
+    }
+  ],
+  "pending": "Servo contact/flush mounting and load qualification; C1 exact MPN. Reference 3D internals illustrative."
+}

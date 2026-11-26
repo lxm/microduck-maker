@@ -1,0 +1,33 @@
+{
+  "status": "EXPORT_QA_PASS_LOCAL_ONLY_PHYSICAL_FIT_PENDING",
+  "revision": "D0.8.3",
+  "copper_weight_oz": [
+    1,
+    0.5,
+    0.5,
+    1
+  ],
+  "copper_layers": 4,
+  "nominal_bbox_mm": [
+    25.5,
+    40
+  ],
+  "source_pcb_sha256": "6e83db6b5f807bea309b8cfd078973c16aa9197fa34370b4dfdf3016c42a44e8",
+  "manufacturing_pcb_sha256": "d72d026f800311e40ae8adadc0cfc18fe668539cc28b9b02e2c9d5ffdabb63b6",
+  "zip": "fabrication/D0_8_3_4L_single/MicroDuck_Neck_D0.8.3_4L_OUT1oz_IN0.5oz_single_25.5x40_TRIAL.zip",
+  "zip_sha256": "30b8d5b41ddd3706bd589258825e246d9341d4d5ce2c74545490bb5d055c6a9f",
+  "files": [
+    "MicroDuck_Neck_D0_8_3_4L_single_25p5x40-B_Cu.gbl",
+    "MicroDuck_Neck_D0_8_3_4L_single_25p5x40-B_Mask.gbs",
+    "MicroDuck_Neck_D0_8_3_4L_single_25p5x40-B_Silkscreen.gbo",
+    "MicroDuck_Neck_D0_8_3_4L_single_25p5x40-Edge_Cuts.gm1",
+    "MicroDuck_Neck_D0_8_3_4L_single_25p5x40-F_Cu.gtl",
+    "MicroDuck_Neck_D0_8_3_4L_single_25p5x40-F_Mask.gts",
+    "MicroDuck_Neck_D0_8_3_4L_single_25p5x40-F_Silkscreen.gto",
+    "MicroDuck_Neck_D0_8_3_4L_single_25p5x40-In1_Cu.g1",
+    "MicroDuck_Neck_D0_8_3_4L_single_25p5x40-In2_Cu.g2",
+    "MicroDuck_Neck_D0_8_3_4L_single_25p5x40-NPTH.drl",
+    "MicroDuck_Neck_D0_8_3_4L_single_25p5x40-PTH.drl",
+    "MicroDuck_Neck_D0_8_3_4L_single_25p5x40-job.gbrjob"
+  ]
+}

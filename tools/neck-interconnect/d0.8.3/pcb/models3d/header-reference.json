@@ -1,0 +1,18 @@
+{
+  "mpn": "HX PM2.0-1x3P ZC H6.35",
+  "LCSC": "C46061726",
+  "external_dimensions_mm": [
+    6.4,
+    2,
+    6.35
+  ],
+  "tail_section_mm": [
+    0.5,
+    0.4
+  ],
+  "tail_length_mm": 2.8,
+  "mouth_visual_only_mm": 0.8,
+  "internal_contacts_not_modelled": true,
+  "source": "../../docs/datasheets/HX_PM2.0-1x3P_ZC_H6.35.pdf",
+  "qualification": "Reference envelope only; physical servo contact and flush seating not proven."
+}

@@ -4,6 +4,8 @@
 
 ## 颈部连接板
 
+`tools/neck-interconnect/d0.8.3/` 为四层排母版，原创 PCB、连接器外形参考模型、说明与检查脚本适用根目录 MIT；器件尺寸资料仅提供链接和哈希，厂商舵机 CAD 未分发。C1 封装派生自 KiCad `CP_EIA-7343-43_Kemet-X_HandSolder`，模型 `CP_7343_43_Kemet_X.step` 保留 Copyright (C) 2017, kicadStepUp。两项库资源适用 **CC BY-SA 4.0 及 KiCad 库例外**，原许可及例外全文随版保留；内嵌于板级电子设计和生成文件的使用适用库例外。模型中的未标注细节为示意，C1 完整器件型号未定。来源、修改范围及许可见 [D0.8.3 资料来源](tools/neck-interconnect/d0.8.3/docs/provenance.md)。
+
 `tools/neck-interconnect/d0.8.1/` 是维护者整理的原创 PCB、简化板级接线模型和说明，适用根目录 MIT。原设计参考 HD-1910 厂家装配尺寸及 [CJT A2007 系列资料](https://www.cjt.com/upload/A2007.pdf)；本次不捆绑厂家舵机 CAD。原配胶壳／短线为简化示意模型，不指代供应商精确模型或替代件认证。来源清单、哈希、整理前后差异与实物待验证项见该目录的 [资料来源](tools/neck-interconnect/d0.8.1/docs/provenance.md)。
 
 ## 标定工具

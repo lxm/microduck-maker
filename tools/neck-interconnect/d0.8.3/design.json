@@ -1,0 +1,175 @@
+{
+  "name": "MicroDuck Neck Interconnect",
+  "revision": "D0.8.3",
+  "date": "2026-11-13",
+  "status": "CHECKED_LOCAL_PROTOTYPE_PHYSICAL_FIT_PENDING",
+  "board_bbox_mm": [
+    25.5,
+    40
+  ],
+  "body_width_mm": 20,
+  "tab_side_F_view": "left",
+  "shaft_spacing_mm": 50,
+  "board_thickness_mm": 1.6,
+  "board_inner_z_mm": -19.5,
+  "copper_layers": 4,
+  "copper_weight_oz": [
+    1,
+    0.5,
+    0.5,
+    1
+  ],
+  "stack_order": [
+    "F.Cu",
+    "In1.Cu VBUS_SERVO",
+    "In2.Cu GND",
+    "B.Cu"
+  ],
+  "github_silkscreen": false,
+  "selected_connectors": [
+    {
+      "reference": "J2",
+      "LCSC": "C46061726",
+      "side": "B.Cu",
+      "MPN": "HX PM2.0-1x3P ZC H6.35",
+      "position_mm": [
+        93.3,
+        141.25
+      ],
+      "drills_mm": [
+        0.7,
+        0.0,
+        0.0,
+        0.7,
+        0.7,
+        0.0
+      ]
+    },
+    {
+      "reference": "J5",
+      "LCSC": "C225336",
+      "side": "B.Cu",
+      "MPN": "A2007WV-3P",
+      "position_mm": [
+        86.75,
+        130.0
+      ],
+      "drills_mm": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "reference": "J6",
+      "LCSC": "C225336",
+      "side": "B.Cu",
+      "MPN": "A2007WV-3P",
+      "position_mm": [
+        86.75,
+        120.0
+      ],
+      "drills_mm": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "reference": "J4",
+      "LCSC": "C46061726",
+      "side": "B.Cu",
+      "MPN": "HX PM2.0-1x3P ZC H6.35",
+      "position_mm": [
+        93.3,
+        108.75
+      ],
+      "drills_mm": [
+        0.7,
+        0.0,
+        0.0,
+        0.7,
+        0.7,
+        0.0
+      ]
+    },
+    {
+      "reference": "J1",
+      "LCSC": "C46061726",
+      "side": "B.Cu",
+      "MPN": "HX PM2.0-1x3P ZC H6.35",
+      "position_mm": [
+        106.7,
+        141.25
+      ],
+      "drills_mm": [
+        0.0,
+        0.7,
+        0.7,
+        0.0,
+        0.0,
+        0.7
+      ]
+    },
+    {
+      "reference": "J3",
+      "LCSC": "C46061726",
+      "side": "B.Cu",
+      "MPN": "HX PM2.0-1x3P ZC H6.35",
+      "position_mm": [
+        106.7,
+        108.75
+      ],
+      "drills_mm": [
+        0.0,
+        0.7,
+        0.7,
+        0.0,
+        0.0,
+        0.7
+      ]
+    }
+  ],
+  "direct_mate_footprint": {
+    "pitch_mm": 2,
+    "drill_mm": 0.7,
+    "pad_diameter_mm": 1.2,
+    "pad_type": "Original TH/SMT combination preserved exactly",
+    "annular_ring_mm": 0.25
+  },
+  "header_external_envelope_mm": [
+    6.4,
+    2,
+    6.35
+  ],
+  "header_tail_mm": [
+    0.5,
+    0.4,
+    2.8
+  ],
+  "mechanical_support": "PCB intended flush at existing plane; no stand-offs or spacers added. Actual round-pin mating/contact pending sample.",
+  "capacitor": {
+    "ref": "C1",
+    "side": "F.Cu",
+    "value": "1000uF 10V",
+    "MPN": null,
+    "package": "7343-43 reference",
+    "qualification": "Exact part and suitability on2S max8.4V pending"
+  },
+  "inner_plane_filled_area_mm2": {
+    "In1.Cu": 650.609731544489,
+    "In2.Cu": 664.2158097365985
+  },
+  "panel": {
+    "layout": [
+      3,
+      2
+    ],
+    "bbox_mm": [
+      94.5,
+      96
+    ],
+    "mouse_bites": true,
+    "Vscore": false
+  }
+}

@@ -4,6 +4,8 @@ import hashlib
 import json
 from pathlib import Path
 import re
+import subprocess
+import sys
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -75,3 +77,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+    subprocess.run([sys.executable, str(Path(__file__).with_name('validate_d083.py'))], check=True)
