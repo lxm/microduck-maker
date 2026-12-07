@@ -1,0 +1,555 @@
+{
+  "revision": "D0.8.4",
+  "variant": "NO_SILKSCREEN",
+  "packaged_date": "2026-12-07",
+  "source_archive_sha256": "62ab47558eaac5516f11139632c3e346adf0fba8d3dc9413ecce37a6907db390",
+  "source_files": [
+    {
+      "source_path": "README.md",
+      "published_path": "README.md",
+      "source_sha256": "496b1ef34372e24fada7b781aab4fc0f2921c1e60fa9fce1cd04e0533cbcc535",
+      "published_sha256": "bde0849474beeb0d8eff63706b17c927fa34df512723afb8f5e2796bab775cf2",
+      "change": "Add public download/provenance links and normalize pin-table spacing only."
+    },
+    {
+      "source_path": "design.json",
+      "published_path": "design.json",
+      "source_sha256": "e181e18ae07e7f285ead8889805ddf6a633fb93a0ed2bd481a9811c33e3b7f3b",
+      "published_sha256": "e181e18ae07e7f285ead8889805ddf6a633fb93a0ed2bd481a9811c33e3b7f3b",
+      "change": "none"
+    },
+    {
+      "source_path": "docs/no-silk-back.png",
+      "published_path": "docs/no-silk-back.png",
+      "source_sha256": "41d96f2f2cf3edb3f09705d9c254f49a13ec4cb9511d732b5dcfb69724848ae3",
+      "published_sha256": "41d96f2f2cf3edb3f09705d9c254f49a13ec4cb9511d732b5dcfb69724848ae3",
+      "change": "none"
+    },
+    {
+      "source_path": "docs/no-silk-front.png",
+      "published_path": "docs/no-silk-front.png",
+      "source_sha256": "03866e37b87a41f2782054ed057c7a5fe8b6c0902ba879d9f86f859c5d2c08f8",
+      "published_sha256": "03866e37b87a41f2782054ed057c7a5fe8b6c0902ba879d9f86f859c5d2c08f8",
+      "change": "none"
+    },
+    {
+      "source_path": "docs/no-silk-isometric.png",
+      "published_path": "docs/no-silk-isometric.png",
+      "source_sha256": "bcea28053d779c2505a06d01eabbba1095c155b8bfb445bf73893e4278c970d2",
+      "published_sha256": "bcea28053d779c2505a06d01eabbba1095c155b8bfb445bf73893e4278c970d2",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/D0_8_4_4L_6up/MicroDuck_Neck_D0.8.4_NO_SILK_4L_6up_GERBER.zip",
+      "published_path": "fabrication/D0_8_4_4L_6up/MicroDuck_Neck_D0.8.4_NO_SILK_4L_6up_GERBER.zip",
+      "source_sha256": "a6e3adf651b36c9c0bff9a833aa2f4d27fbb589843ad886e90fb7d2c53f1a091",
+      "published_sha256": "a6e3adf651b36c9c0bff9a833aa2f4d27fbb589843ad886e90fb7d2c53f1a091",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/D0_8_4_4L_6up/MicroDuck_Neck_D0_8_4_4L_6up_94p5x96.kicad_pcb",
+      "published_path": "fabrication/D0_8_4_4L_6up/MicroDuck_Neck_D0_8_4_4L_6up_94p5x96.kicad_pcb",
+      "source_sha256": "611f8ba6797b4d83fb85103da3d0b3a4bf4ebdecb2b5f00ddc683d8ab48bf511",
+      "published_sha256": "611f8ba6797b4d83fb85103da3d0b3a4bf4ebdecb2b5f00ddc683d8ab48bf511",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/D0_8_4_4L_6up/MicroDuck_Neck_D0_8_4_4L_6up_94p5x96.kicad_pro",
+      "published_path": "fabrication/D0_8_4_4L_6up/MicroDuck_Neck_D0_8_4_4L_6up_94p5x96.kicad_pro",
+      "source_sha256": "61a33464d268526b58ae8f7114fa3541dad27d2875a1c13806e80f4589ecfb75",
+      "published_sha256": "61a33464d268526b58ae8f7114fa3541dad27d2875a1c13806e80f4589ecfb75",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/D0_8_4_4L_6up/ORDER_PARAMETERS.txt",
+      "published_path": "fabrication/D0_8_4_4L_6up/ORDER_PARAMETERS.txt",
+      "source_sha256": "e224e49932871e840ef81a9f736cd5f0d4a61de4da48d8da40aee26d7bd1399d",
+      "published_sha256": "e224e49932871e840ef81a9f736cd5f0d4a61de4da48d8da40aee26d7bd1399d",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/D0_8_4_4L_6up/gerbers/MicroDuck_Neck_D0_8_4_4L_6up_94p5x96-B_Cu.gbl",
+      "published_path": "fabrication/D0_8_4_4L_6up/gerbers/MicroDuck_Neck_D0_8_4_4L_6up_94p5x96-B_Cu.gbl",
+      "source_sha256": "f377d1ccdb0e61644a3fde86e46f3b584bdf432c396280a6bb8c82e1ffc14b50",
+      "published_sha256": "f377d1ccdb0e61644a3fde86e46f3b584bdf432c396280a6bb8c82e1ffc14b50",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/D0_8_4_4L_6up/gerbers/MicroDuck_Neck_D0_8_4_4L_6up_94p5x96-B_Mask.gbs",
+      "published_path": "fabrication/D0_8_4_4L_6up/gerbers/MicroDuck_Neck_D0_8_4_4L_6up_94p5x96-B_Mask.gbs",
+      "source_sha256": "b36d7064688e5ed55a8d6465b8f4e54cc7c24790f235a01106277356cca67a47",
+      "published_sha256": "b36d7064688e5ed55a8d6465b8f4e54cc7c24790f235a01106277356cca67a47",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/D0_8_4_4L_6up/gerbers/MicroDuck_Neck_D0_8_4_4L_6up_94p5x96-Edge_Cuts.gm1",
+      "published_path": "fabrication/D0_8_4_4L_6up/gerbers/MicroDuck_Neck_D0_8_4_4L_6up_94p5x96-Edge_Cuts.gm1",
+      "source_sha256": "1dfcc43f30aedbda54e0a2748231763dfe3613876aa85a79d498802045b67f63",
+      "published_sha256": "1dfcc43f30aedbda54e0a2748231763dfe3613876aa85a79d498802045b67f63",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/D0_8_4_4L_6up/gerbers/MicroDuck_Neck_D0_8_4_4L_6up_94p5x96-F_Cu.gtl",
+      "published_path": "fabrication/D0_8_4_4L_6up/gerbers/MicroDuck_Neck_D0_8_4_4L_6up_94p5x96-F_Cu.gtl",
+      "source_sha256": "88b6e1ba046a74e88980c4ea257684d73e3eacba0b3e5102ffe78959689f505a",
+      "published_sha256": "88b6e1ba046a74e88980c4ea257684d73e3eacba0b3e5102ffe78959689f505a",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/D0_8_4_4L_6up/gerbers/MicroDuck_Neck_D0_8_4_4L_6up_94p5x96-F_Mask.gts",
+      "published_path": "fabrication/D0_8_4_4L_6up/gerbers/MicroDuck_Neck_D0_8_4_4L_6up_94p5x96-F_Mask.gts",
+      "source_sha256": "14e10a4fa7541913a2082696cdfa5f2584f5fca5a44898a4cd73ec6e427730db",
+      "published_sha256": "14e10a4fa7541913a2082696cdfa5f2584f5fca5a44898a4cd73ec6e427730db",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/D0_8_4_4L_6up/gerbers/MicroDuck_Neck_D0_8_4_4L_6up_94p5x96-In1_Cu.g1",
+      "published_path": "fabrication/D0_8_4_4L_6up/gerbers/MicroDuck_Neck_D0_8_4_4L_6up_94p5x96-In1_Cu.g1",
+      "source_sha256": "9fecbbc65545a823ca8790ffb810dee9c7a7d65803bacb10042d24f390eaa06b",
+      "published_sha256": "9fecbbc65545a823ca8790ffb810dee9c7a7d65803bacb10042d24f390eaa06b",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/D0_8_4_4L_6up/gerbers/MicroDuck_Neck_D0_8_4_4L_6up_94p5x96-In2_Cu.g2",
+      "published_path": "fabrication/D0_8_4_4L_6up/gerbers/MicroDuck_Neck_D0_8_4_4L_6up_94p5x96-In2_Cu.g2",
+      "source_sha256": "9d00151584d60e51cdef2e41cbffbbd4f0a70f70a5aad110c18367e0c0f1d64a",
+      "published_sha256": "9d00151584d60e51cdef2e41cbffbbd4f0a70f70a5aad110c18367e0c0f1d64a",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/D0_8_4_4L_6up/gerbers/MicroDuck_Neck_D0_8_4_4L_6up_94p5x96-NPTH.drl",
+      "published_path": "fabrication/D0_8_4_4L_6up/gerbers/MicroDuck_Neck_D0_8_4_4L_6up_94p5x96-NPTH.drl",
+      "source_sha256": "79ce42a9ae4435baa27f9eecc91e3a4ab89fd65f740603042673a4dd1910da01",
+      "published_sha256": "79ce42a9ae4435baa27f9eecc91e3a4ab89fd65f740603042673a4dd1910da01",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/D0_8_4_4L_6up/gerbers/MicroDuck_Neck_D0_8_4_4L_6up_94p5x96-PTH.drl",
+      "published_path": "fabrication/D0_8_4_4L_6up/gerbers/MicroDuck_Neck_D0_8_4_4L_6up_94p5x96-PTH.drl",
+      "source_sha256": "e8d79a85456aa58241b7e378a345af646a6f97fb759c9f24778520ff41fe2048",
+      "published_sha256": "e8d79a85456aa58241b7e378a345af646a6f97fb759c9f24778520ff41fe2048",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/D0_8_4_4L_6up/gerbers/MicroDuck_Neck_D0_8_4_4L_6up_94p5x96-job.gbrjob",
+      "published_path": "fabrication/D0_8_4_4L_6up/gerbers/MicroDuck_Neck_D0_8_4_4L_6up_94p5x96-job.gbrjob",
+      "source_sha256": "cc0f96eb7f18476e97ece44271643a5f25b05b34374c405ca03056fc7fa261f1",
+      "published_sha256": "cc0f96eb7f18476e97ece44271643a5f25b05b34374c405ca03056fc7fa261f1",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/D0_8_4_4L_single/MicroDuck_Neck_D0.8.4_NO_SILK_4L_single_GERBER.zip",
+      "published_path": "fabrication/D0_8_4_4L_single/MicroDuck_Neck_D0.8.4_NO_SILK_4L_single_GERBER.zip",
+      "source_sha256": "206dc3fb2da73bf9806da9e75bb125c0c85108782e969034d7f733ed34978ef9",
+      "published_sha256": "206dc3fb2da73bf9806da9e75bb125c0c85108782e969034d7f733ed34978ef9",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/D0_8_4_4L_single/MicroDuck_Neck_D0_8_4_4L_single_25p5x40.kicad_pcb",
+      "published_path": "fabrication/D0_8_4_4L_single/MicroDuck_Neck_D0_8_4_4L_single_25p5x40.kicad_pcb",
+      "source_sha256": "12d649f533aaa614b831d294e9fdd67c16ee519c4a1d524b5dd50fda34717dc6",
+      "published_sha256": "12d649f533aaa614b831d294e9fdd67c16ee519c4a1d524b5dd50fda34717dc6",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/D0_8_4_4L_single/MicroDuck_Neck_D0_8_4_4L_single_25p5x40.kicad_pro",
+      "published_path": "fabrication/D0_8_4_4L_single/MicroDuck_Neck_D0_8_4_4L_single_25p5x40.kicad_pro",
+      "source_sha256": "0ae0408dcaf518ceb87512f032fd4a5b7d4765f35caea9b07325ba83efbb95ca",
+      "published_sha256": "0ae0408dcaf518ceb87512f032fd4a5b7d4765f35caea9b07325ba83efbb95ca",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/D0_8_4_4L_single/ORDER_PARAMETERS.txt",
+      "published_path": "fabrication/D0_8_4_4L_single/ORDER_PARAMETERS.txt",
+      "source_sha256": "6a5c96724330fa8f07e0a8c6d328b257105c2867529c9eae08e3231630989d0c",
+      "published_sha256": "6a5c96724330fa8f07e0a8c6d328b257105c2867529c9eae08e3231630989d0c",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/D0_8_4_4L_single/fp-lib-table",
+      "published_path": "fabrication/D0_8_4_4L_single/fp-lib-table",
+      "source_sha256": "03e1eb3f3b491af86c34892bf24d53f92d40214b026216b72af2d95cc18a38c6",
+      "published_sha256": "03e1eb3f3b491af86c34892bf24d53f92d40214b026216b72af2d95cc18a38c6",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/D0_8_4_4L_single/gerbers/MicroDuck_Neck_D0_8_4_4L_single_25p5x40-B_Cu.gbl",
+      "published_path": "fabrication/D0_8_4_4L_single/gerbers/MicroDuck_Neck_D0_8_4_4L_single_25p5x40-B_Cu.gbl",
+      "source_sha256": "27aed703395762e7c385ac3169c5ca0b8569a59c9c241461594e8885ea9b4bf2",
+      "published_sha256": "27aed703395762e7c385ac3169c5ca0b8569a59c9c241461594e8885ea9b4bf2",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/D0_8_4_4L_single/gerbers/MicroDuck_Neck_D0_8_4_4L_single_25p5x40-B_Mask.gbs",
+      "published_path": "fabrication/D0_8_4_4L_single/gerbers/MicroDuck_Neck_D0_8_4_4L_single_25p5x40-B_Mask.gbs",
+      "source_sha256": "b8f7c377d6a6c9d70e996f2b0d4806c28637650bc84bce789e254ea0c5ed9fbd",
+      "published_sha256": "b8f7c377d6a6c9d70e996f2b0d4806c28637650bc84bce789e254ea0c5ed9fbd",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/D0_8_4_4L_single/gerbers/MicroDuck_Neck_D0_8_4_4L_single_25p5x40-Edge_Cuts.gm1",
+      "published_path": "fabrication/D0_8_4_4L_single/gerbers/MicroDuck_Neck_D0_8_4_4L_single_25p5x40-Edge_Cuts.gm1",
+      "source_sha256": "f24bdc2844b28de3ba1b50efa1b519923a0de7ff38f2d90f8fd2afd07fe958d9",
+      "published_sha256": "f24bdc2844b28de3ba1b50efa1b519923a0de7ff38f2d90f8fd2afd07fe958d9",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/D0_8_4_4L_single/gerbers/MicroDuck_Neck_D0_8_4_4L_single_25p5x40-F_Cu.gtl",
+      "published_path": "fabrication/D0_8_4_4L_single/gerbers/MicroDuck_Neck_D0_8_4_4L_single_25p5x40-F_Cu.gtl",
+      "source_sha256": "6fd6204639e466b2408599ad6e7a3af2bd65a0f49a0bdc81e2ab5f1d44d89a37",
+      "published_sha256": "6fd6204639e466b2408599ad6e7a3af2bd65a0f49a0bdc81e2ab5f1d44d89a37",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/D0_8_4_4L_single/gerbers/MicroDuck_Neck_D0_8_4_4L_single_25p5x40-F_Mask.gts",
+      "published_path": "fabrication/D0_8_4_4L_single/gerbers/MicroDuck_Neck_D0_8_4_4L_single_25p5x40-F_Mask.gts",
+      "source_sha256": "13e7b39cec42be29858aa3297f65b18b1ad30ead00a283db90f88b1e8591bebe",
+      "published_sha256": "13e7b39cec42be29858aa3297f65b18b1ad30ead00a283db90f88b1e8591bebe",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/D0_8_4_4L_single/gerbers/MicroDuck_Neck_D0_8_4_4L_single_25p5x40-In1_Cu.g1",
+      "published_path": "fabrication/D0_8_4_4L_single/gerbers/MicroDuck_Neck_D0_8_4_4L_single_25p5x40-In1_Cu.g1",
+      "source_sha256": "9317d27e37a3970aa7a8a72781b9b5393d9e2da24ab7077219dbf29773eddf66",
+      "published_sha256": "9317d27e37a3970aa7a8a72781b9b5393d9e2da24ab7077219dbf29773eddf66",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/D0_8_4_4L_single/gerbers/MicroDuck_Neck_D0_8_4_4L_single_25p5x40-In2_Cu.g2",
+      "published_path": "fabrication/D0_8_4_4L_single/gerbers/MicroDuck_Neck_D0_8_4_4L_single_25p5x40-In2_Cu.g2",
+      "source_sha256": "52d5cc686700660c8f2820aa217b7cebee6005ffe5cbf3a0e0ecabfacc046f25",
+      "published_sha256": "52d5cc686700660c8f2820aa217b7cebee6005ffe5cbf3a0e0ecabfacc046f25",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/D0_8_4_4L_single/gerbers/MicroDuck_Neck_D0_8_4_4L_single_25p5x40-NPTH.drl",
+      "published_path": "fabrication/D0_8_4_4L_single/gerbers/MicroDuck_Neck_D0_8_4_4L_single_25p5x40-NPTH.drl",
+      "source_sha256": "343c83dc5bbfa4d722bb60d0747ca5da48b621267950cc738772789d54e68003",
+      "published_sha256": "343c83dc5bbfa4d722bb60d0747ca5da48b621267950cc738772789d54e68003",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/D0_8_4_4L_single/gerbers/MicroDuck_Neck_D0_8_4_4L_single_25p5x40-PTH.drl",
+      "published_path": "fabrication/D0_8_4_4L_single/gerbers/MicroDuck_Neck_D0_8_4_4L_single_25p5x40-PTH.drl",
+      "source_sha256": "e9b71231d4c3b749d56dfc883a5db2c9e8523f3a4cebe7120a975d46bce0a641",
+      "published_sha256": "e9b71231d4c3b749d56dfc883a5db2c9e8523f3a4cebe7120a975d46bce0a641",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/D0_8_4_4L_single/gerbers/MicroDuck_Neck_D0_8_4_4L_single_25p5x40-job.gbrjob",
+      "published_path": "fabrication/D0_8_4_4L_single/gerbers/MicroDuck_Neck_D0_8_4_4L_single_25p5x40-job.gbrjob",
+      "source_sha256": "6ad2309379a43707c641e5c0b054ee66a155417f0d6a429201470b8759a51aaf",
+      "published_sha256": "6ad2309379a43707c641e5c0b054ee66a155417f0d6a429201470b8759a51aaf",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/assembly_D0_8_4/6up/BOM.csv",
+      "published_path": "fabrication/assembly_D0_8_4/6up/BOM.csv",
+      "source_sha256": "8c74c479624102fae82483f04ad7ce12206b5859b65f702399069be182ca5b36",
+      "published_sha256": "8c74c479624102fae82483f04ad7ce12206b5859b65f702399069be182ca5b36",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/assembly_D0_8_4/6up/CPL.csv",
+      "published_path": "fabrication/assembly_D0_8_4/6up/CPL.csv",
+      "source_sha256": "8e4610b94daf29d7c8649e4b937cdc3c100a5cad806a6e5a9896d982c18bf6a4",
+      "published_sha256": "8e4610b94daf29d7c8649e4b937cdc3c100a5cad806a6e5a9896d982c18bf6a4",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/assembly_D0_8_4/6up/KiCad_positions_source.csv",
+      "published_path": "fabrication/assembly_D0_8_4/6up/KiCad_positions_source.csv",
+      "source_sha256": "60012c5a51a08e41e7f29947be4d0f5ca3e441c3d3668718a0c38c4824c71717",
+      "published_sha256": "60012c5a51a08e41e7f29947be4d0f5ca3e441c3d3668718a0c38c4824c71717",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/assembly_D0_8_4/6up/README.txt",
+      "published_path": "fabrication/assembly_D0_8_4/6up/README.txt",
+      "source_sha256": "8be0fe58ccc53a9a89c51aeffdee9482f331f4cc938b1944d1860cc885cc9048",
+      "published_sha256": "8be0fe58ccc53a9a89c51aeffdee9482f331f4cc938b1944d1860cc885cc9048",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/assembly_D0_8_4/6up/assembly_details.csv",
+      "published_path": "fabrication/assembly_D0_8_4/6up/assembly_details.csv",
+      "source_sha256": "e013f6f0737f6bccdd21538b403c230c8b0e8361dbe2444ce86b5b958d479763",
+      "published_sha256": "e013f6f0737f6bccdd21538b403c230c8b0e8361dbe2444ce86b5b958d479763",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/assembly_D0_8_4/single/BOM.csv",
+      "published_path": "fabrication/assembly_D0_8_4/single/BOM.csv",
+      "source_sha256": "ac16dafab94595cf24cf02b5969d0bee0063188bad47b441af3f75eebee7dad3",
+      "published_sha256": "ac16dafab94595cf24cf02b5969d0bee0063188bad47b441af3f75eebee7dad3",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/assembly_D0_8_4/single/CPL.csv",
+      "published_path": "fabrication/assembly_D0_8_4/single/CPL.csv",
+      "source_sha256": "7fc28b4b887b64dc2b758682ca09965385cea7baa0ac6de8eaf1fb9b9a8c70d3",
+      "published_sha256": "7fc28b4b887b64dc2b758682ca09965385cea7baa0ac6de8eaf1fb9b9a8c70d3",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/assembly_D0_8_4/single/KiCad_positions_source.csv",
+      "published_path": "fabrication/assembly_D0_8_4/single/KiCad_positions_source.csv",
+      "source_sha256": "be5f4f960c251d5bc5159ba788dc9b929dc57ba9764dd180c829917becd73376",
+      "published_sha256": "be5f4f960c251d5bc5159ba788dc9b929dc57ba9764dd180c829917becd73376",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/assembly_D0_8_4/single/README.txt",
+      "published_path": "fabrication/assembly_D0_8_4/single/README.txt",
+      "source_sha256": "8be0fe58ccc53a9a89c51aeffdee9482f331f4cc938b1944d1860cc885cc9048",
+      "published_sha256": "8be0fe58ccc53a9a89c51aeffdee9482f331f4cc938b1944d1860cc885cc9048",
+      "change": "none"
+    },
+    {
+      "source_path": "fabrication/assembly_D0_8_4/single/assembly_details.csv",
+      "published_path": "fabrication/assembly_D0_8_4/single/assembly_details.csv",
+      "source_sha256": "ae1adde80286a27275c98b077cf337a35b8d699efe2236f1aa4af4e1b4b1b422",
+      "published_sha256": "ae1adde80286a27275c98b077cf337a35b8d699efe2236f1aa4af4e1b4b1b422",
+      "change": "none"
+    },
+    {
+      "source_path": "mechanical/MicroDuck_Neck_D0_8_4_PCB_assembly.step",
+      "published_path": "mechanical/MicroDuck_Neck_D0_8_4_PCB_assembly.step",
+      "source_sha256": "addd2fea0208dbdf26d75697a719dbe8c5645ecdda7621888392a03163d30aa4",
+      "published_sha256": "addd2fea0208dbdf26d75697a719dbe8c5645ecdda7621888392a03163d30aa4",
+      "change": "none"
+    },
+    {
+      "source_path": "mechanical/board-outline-edges.json",
+      "published_path": "mechanical/board-outline-edges.json",
+      "source_sha256": "7c1ba1671f0ccccad8609af8dc2f44e9691bb4925a946127d557ead37927ce2b",
+      "published_sha256": "7c1ba1671f0ccccad8609af8dc2f44e9691bb4925a946127d557ead37927ce2b",
+      "change": "none"
+    },
+    {
+      "source_path": "mechanical/panel-6up-face.brep",
+      "published_path": "mechanical/panel-6up-face.brep",
+      "source_sha256": "d0d3e20831e3619416f802b3ba0dc7187b25729efe1f7ba568ce04d91051d4a6",
+      "published_sha256": "d0d3e20831e3619416f802b3ba0dc7187b25729efe1f7ba568ce04d91051d4a6",
+      "change": "none"
+    },
+    {
+      "source_path": "mechanical/panel-6up-manufacturing-face.brep",
+      "published_path": "mechanical/panel-6up-manufacturing-face.brep",
+      "source_sha256": "28f6eb09adadd55584f1be634a41073786fffd2fdc765e79f6ab00ec002709be",
+      "published_sha256": "28f6eb09adadd55584f1be634a41073786fffd2fdc765e79f6ab00ec002709be",
+      "change": "none"
+    },
+    {
+      "source_path": "mechanical/panel-6up-manufacturing-geometry.json",
+      "published_path": "mechanical/panel-6up-manufacturing-geometry.json",
+      "source_sha256": "83933a3db5d1a4692900ba0b757d4d160a6dc49091596b6127822d10c3499b23",
+      "published_sha256": "83933a3db5d1a4692900ba0b757d4d160a6dc49091596b6127822d10c3499b23",
+      "change": "none"
+    },
+    {
+      "source_path": "mechanical/panel-layout.json",
+      "published_path": "mechanical/panel-layout.json",
+      "source_sha256": "469aa2b016c28d7740324920d4b8fce551e95f1754ce60efa5bdc005869ec9c9",
+      "published_sha256": "469aa2b016c28d7740324920d4b8fce551e95f1754ce60efa5bdc005869ec9c9",
+      "change": "none"
+    },
+    {
+      "source_path": "pcb/Neck.kicad_sym",
+      "published_path": "pcb/Neck.kicad_sym",
+      "source_sha256": "988d9a01d8759771a18a050a7dedb41cc89decd5b606293a01129cc4a03d6c30",
+      "published_sha256": "988d9a01d8759771a18a050a7dedb41cc89decd5b606293a01129cc4a03d6c30",
+      "change": "none"
+    },
+    {
+      "source_path": "pcb/Neck.pretty/CJT_A2007WV_3P_PROD.kicad_mod",
+      "published_path": "pcb/Neck.pretty/CJT_A2007WV_3P_PROD.kicad_mod",
+      "source_sha256": "3bc0cd483acd1659268df82efab23675b9022da7139886b829f9ecce4764bf86",
+      "published_sha256": "3bc0cd483acd1659268df82efab23675b9022da7139886b829f9ecce4764bf86",
+      "change": "none"
+    },
+    {
+      "source_path": "pcb/Neck.pretty/CaseMount_D2.kicad_mod",
+      "published_path": "pcb/Neck.pretty/CaseMount_D2.kicad_mod",
+      "source_sha256": "f6b3b7b3faf878c0198ebe27f67b72fefb930546fcee859fd55da36d72fb6305",
+      "published_sha256": "f6b3b7b3faf878c0198ebe27f67b72fefb930546fcee859fd55da36d72fb6305",
+      "change": "none"
+    },
+    {
+      "source_path": "pcb/Neck.pretty/CaseMount_Lower_AssemblyReference.kicad_mod",
+      "published_path": "pcb/Neck.pretty/CaseMount_Lower_AssemblyReference.kicad_mod",
+      "source_sha256": "1b4437259fe83506afb29d6e892d5b5e2e18272d2ffcb9781c14ec3d12f80aaf",
+      "published_sha256": "1b4437259fe83506afb29d6e892d5b5e2e18272d2ffcb9781c14ec3d12f80aaf",
+      "change": "none"
+    },
+    {
+      "source_path": "pcb/Neck.pretty/CaseMount_Upper_AssemblyReference.kicad_mod",
+      "published_path": "pcb/Neck.pretty/CaseMount_Upper_AssemblyReference.kicad_mod",
+      "source_sha256": "32a873f726757ebb79f760bcf514e34d9c786fe73764c70ffb3b998c65d7a470",
+      "published_sha256": "32a873f726757ebb79f760bcf514e34d9c786fe73764c70ffb3b998c65d7a470",
+      "change": "none"
+    },
+    {
+      "source_path": "pcb/Neck.pretty/TH_C46061726_J1.kicad_mod",
+      "published_path": "pcb/Neck.pretty/TH_C46061726_J1.kicad_mod",
+      "source_sha256": "f9a426d1804f74dbcff6e0237b7f3ef6ceed57ceeb2887666b35723c19fdfad3",
+      "published_sha256": "f9a426d1804f74dbcff6e0237b7f3ef6ceed57ceeb2887666b35723c19fdfad3",
+      "change": "none"
+    },
+    {
+      "source_path": "pcb/Neck.pretty/TH_C46061726_J2.kicad_mod",
+      "published_path": "pcb/Neck.pretty/TH_C46061726_J2.kicad_mod",
+      "source_sha256": "a9e0d85391804a0b64a8e4397758839469975d0fafb6fc733dc26113d757e43e",
+      "published_sha256": "a9e0d85391804a0b64a8e4397758839469975d0fafb6fc733dc26113d757e43e",
+      "change": "none"
+    },
+    {
+      "source_path": "pcb/Neck.pretty/TH_C46061726_J3.kicad_mod",
+      "published_path": "pcb/Neck.pretty/TH_C46061726_J3.kicad_mod",
+      "source_sha256": "5eb41782626f16f9c916c32d99eef4119553e6687c9e84cf8588f9b5670b806c",
+      "published_sha256": "5eb41782626f16f9c916c32d99eef4119553e6687c9e84cf8588f9b5670b806c",
+      "change": "none"
+    },
+    {
+      "source_path": "pcb/Neck.pretty/TH_C46061726_J4.kicad_mod",
+      "published_path": "pcb/Neck.pretty/TH_C46061726_J4.kicad_mod",
+      "source_sha256": "71fccd35d9b4e5b4e52869ec9028842ba29701ec9d6caee1bfe78b53802b05d3",
+      "published_sha256": "71fccd35d9b4e5b4e52869ec9028842ba29701ec9d6caee1bfe78b53802b05d3",
+      "change": "none"
+    },
+    {
+      "source_path": "pcb/fp-lib-table",
+      "published_path": "pcb/fp-lib-table",
+      "source_sha256": "73a3e5dc85f76cefa999a6c8b21d3193acf2b3fc8fa79965da36f5c6b9d49b97",
+      "published_sha256": "73a3e5dc85f76cefa999a6c8b21d3193acf2b3fc8fa79965da36f5c6b9d49b97",
+      "change": "none"
+    },
+    {
+      "source_path": "pcb/models3d/A2007WV_3P.step",
+      "published_path": "pcb/models3d/A2007WV_3P.step",
+      "source_sha256": "ad2daec779d53d5cdbdfa97045b463f4af4999733ee39ec2f3c62a5e174697d8",
+      "published_sha256": "ad2daec779d53d5cdbdfa97045b463f4af4999733ee39ec2f3c62a5e174697d8",
+      "change": "none"
+    },
+    {
+      "source_path": "pcb/models3d/Hanxia_C46061726_H6p35_reference.step",
+      "published_path": "pcb/models3d/Hanxia_C46061726_H6p35_reference.step",
+      "source_sha256": "c9ff21dd0cd75b459c075aabd56f89dba31242600aa8df24d0a7aa9edd0145dd",
+      "published_sha256": "c9ff21dd0cd75b459c075aabd56f89dba31242600aa8df24d0a7aa9edd0145dd",
+      "change": "none"
+    },
+    {
+      "source_path": "pcb/neck_D0.kicad_pcb",
+      "published_path": "pcb/neck_D0.kicad_pcb",
+      "source_sha256": "28bcf3c2ad96bd0766222eadb5cf115f85b600d51268894bf3b395b715eb7143",
+      "published_sha256": "28bcf3c2ad96bd0766222eadb5cf115f85b600d51268894bf3b395b715eb7143",
+      "change": "none"
+    },
+    {
+      "source_path": "pcb/neck_D0.kicad_pro",
+      "published_path": "pcb/neck_D0.kicad_pro",
+      "source_sha256": "0ae0408dcaf518ceb87512f032fd4a5b7d4765f35caea9b07325ba83efbb95ca",
+      "published_sha256": "0ae0408dcaf518ceb87512f032fd4a5b7d4765f35caea9b07325ba83efbb95ca",
+      "change": "none"
+    },
+    {
+      "source_path": "pcb/neck_D0.kicad_sch",
+      "published_path": "pcb/neck_D0.kicad_sch",
+      "source_sha256": "cfc6c82687b997c8a88068225625cf495b8940a84de7c824be4e5c446e01b6d7",
+      "published_sha256": "cfc6c82687b997c8a88068225625cf495b8940a84de7c824be4e5c446e01b6d7",
+      "change": "none"
+    },
+    {
+      "source_path": "pcb/sym-lib-table",
+      "published_path": "pcb/sym-lib-table",
+      "source_sha256": "b451650c739470422616113df0b5da075b6933c36a07d5a9798e08d8ca308d3e",
+      "published_sha256": "b451650c739470422616113df0b5da075b6933c36a07d5a9798e08d8ca308d3e",
+      "change": "none"
+    },
+    {
+      "source_path": "scripts/export_no_silk.py",
+      "published_path": "scripts/export_no_silk.py",
+      "source_sha256": "43f615dfda4dcc2212ed72652a35c5b6f5b9bacb79320a2f5e2746f30c669303",
+      "published_sha256": "43f615dfda4dcc2212ed72652a35c5b6f5b9bacb79320a2f5e2746f30c669303",
+      "change": "none"
+    },
+    {
+      "source_path": "scripts/package_no_silk.py",
+      "published_path": "scripts/package_no_silk.py",
+      "source_sha256": "3ec1285c293e6964e145ab6a757fe6d57dd7051db93948202595e4217a069672",
+      "published_sha256": "3ec1285c293e6964e145ab6a757fe6d57dd7051db93948202595e4217a069672",
+      "change": "none"
+    },
+    {
+      "source_path": "scripts/remove_silkscreen.py",
+      "published_path": "scripts/remove_silkscreen.py",
+      "source_sha256": "3bf02cfb968c2c3d7b77bde706a2cec0f4386a553890a835f5346c5f0caab04f",
+      "published_sha256": "3bf02cfb968c2c3d7b77bde706a2cec0f4386a553890a835f5346c5f0caab04f",
+      "change": "none"
+    },
+    {
+      "source_path": "validation/erc.json",
+      "published_path": "validation/erc.json",
+      "source_sha256": "6909ea1d49947ccfadcb80bf792738d0e48169a55366c27aa931afca4f34684b",
+      "published_sha256": "6909ea1d49947ccfadcb80bf792738d0e48169a55366c27aa931afca4f34684b",
+      "change": "none"
+    },
+    {
+      "source_path": "validation/master-drc.json",
+      "published_path": "validation/master-drc.json",
+      "source_sha256": "ecf4077b192e24021d7767c3c86968a11a3f8aee6a240fb0a849ffa44417853e",
+      "published_sha256": "ecf4077b192e24021d7767c3c86968a11a3f8aee6a240fb0a849ffa44417853e",
+      "change": "none"
+    },
+    {
+      "source_path": "validation/no-silk-preparation.json",
+      "published_path": "validation/no-silk-preparation.json",
+      "source_sha256": "720f3531af415eba07a262b0713c04b4b8792cd20ff29c344e02929ce98117dd",
+      "published_sha256": "720f3531af415eba07a262b0713c04b4b8792cd20ff29c344e02929ce98117dd",
+      "change": "none"
+    },
+    {
+      "source_path": "validation/no-silk-verification.json",
+      "published_path": "validation/no-silk-verification.json",
+      "source_sha256": "bd650c48963430d690d98b209660bec9b056f12cfae38868496d902ec27818f2",
+      "published_sha256": "bd650c48963430d690d98b209660bec9b056f12cfae38868496d902ec27818f2",
+      "change": "none"
+    },
+    {
+      "source_path": "validation/panel-drc.json",
+      "published_path": "validation/panel-drc.json",
+      "source_sha256": "1a757a0f8bbccd6c3a0dbc95f94a3a2796d585c83300ad92a94d7c152589713f",
+      "published_sha256": "1a757a0f8bbccd6c3a0dbc95f94a3a2796d585c83300ad92a94d7c152589713f",
+      "change": "none"
+    },
+    {
+      "source_path": "validation/single-fab-drc.json",
+      "published_path": "validation/single-fab-drc.json",
+      "source_sha256": "e4065d8db8a9c9665414a6b89d481b605934882120b99039217911e7452f19d3",
+      "published_sha256": "e4065d8db8a9c9665414a6b89d481b605934882120b99039217911e7452f19d3",
+      "change": "none"
+    },
+    {
+      "source_path": "release-manifest.json",
+      "published_path": "source-release-manifest.json",
+      "source_sha256": "d60a5b22f8990b9a60c5a75f581670e117ae59c2f88e0513b2c868fbf812ca3a",
+      "published_sha256": "d60a5b22f8990b9a60c5a75f581670e117ae59c2f88e0513b2c868fbf812ca3a",
+      "change": "none"
+    },
+    {
+      "source_path": "delivery-check.json",
+      "published_path": "source-delivery-check.json",
+      "source_sha256": "e42171ea036a49cc031362d9ea283b5ec3e6c5f287b178191a0b344fd0565aa1",
+      "published_sha256": "e42171ea036a49cc031362d9ea283b5ec3e6c5f287b178191a0b344fd0565aa1",
+      "change": "none"
+    },
+    {
+      "source_path": "MicroDuck_Neck_D0.8.4_NO_SILK_20261207.zip",
+      "published_path": "MicroDuck_Neck_D0.8.4_NO_SILK_20261207.zip",
+      "source_sha256": "62ab47558eaac5516f11139632c3e346adf0fba8d3dc9413ecce37a6907db390",
+      "published_sha256": "62ab47558eaac5516f11139632c3e346adf0fba8d3dc9413ecce37a6907db390",
+      "change": "none"
+    }
+  ],
+  "scope": "Publish the final no-silkscreen production package. No changes to native CAD, connector models, manufacturing ZIPs, or placement data. Public README and provenance docs are updated separately."
+}

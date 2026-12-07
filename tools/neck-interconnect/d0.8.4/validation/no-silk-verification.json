@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "variant": "D0.8.4 NO SILKSCREEN",
+  "date": "2026-12-07",
+  "checks": [
+    {
+      "board": "pcb/neck_D0.kicad_pcb",
+      "physical_records_exactly_match_previous_production_board": true,
+      "no_front_or_back_silkscreen_records": true,
+      "DRC_violations": 0,
+      "unconnected": 0,
+      "sha256": "28bcf3c2ad96bd0766222eadb5cf115f85b600d51268894bf3b395b715eb7143"
+    },
+    {
+      "board": "fabrication/D0_8_4_4L_single/MicroDuck_Neck_D0_8_4_4L_single_25p5x40.kicad_pcb",
+      "physical_records_exactly_match_previous_production_board": true,
+      "no_front_or_back_silkscreen_records": true,
+      "DRC_violations": 0,
+      "unconnected": 0,
+      "sha256": "12d649f533aaa614b831d294e9fdd67c16ee519c4a1d524b5dd50fda34717dc6"
+    },
+    {
+      "board": "fabrication/D0_8_4_4L_6up/MicroDuck_Neck_D0_8_4_4L_6up_94p5x96.kicad_pcb",
+      "physical_records_exactly_match_previous_production_board": true,
+      "no_front_or_back_silkscreen_records": true,
+      "DRC_violations": 0,
+      "unconnected": 0,
+      "sha256": "611f8ba6797b4d83fb85103da3d0b3a4bf4ebdecb2b5f00ddc683d8ab48bf511"
+    }
+  ],
+  "outputs": [
+    {
+      "variant": "single",
+      "zip": "fabrication/D0_8_4_4L_single/MicroDuck_Neck_D0.8.4_NO_SILK_4L_single_GERBER.zip",
+      "sha256": "206dc3fb2da73bf9806da9e75bb125c0c85108782e969034d7f733ed34978ef9",
+      "file_count": 10,
+      "copper_layers": 4,
+      "legend_files": 0,
+      "copper_mask_outline_drill_equal_to_previous_export": [
+        "MicroDuck_Neck_D0_8_4_4L_single_25p5x40-B_Cu.gbl",
+        "MicroDuck_Neck_D0_8_4_4L_single_25p5x40-B_Mask.gbs",
+        "MicroDuck_Neck_D0_8_4_4L_single_25p5x40-Edge_Cuts.gm1",
+        "MicroDuck_Neck_D0_8_4_4L_single_25p5x40-F_Cu.gtl",
+        "MicroDuck_Neck_D0_8_4_4L_single_25p5x40-F_Mask.gts",
+        "MicroDuck_Neck_D0_8_4_4L_single_25p5x40-In1_Cu.g1",
+        "MicroDuck_Neck_D0_8_4_4L_single_25p5x40-In2_Cu.g2",
+        "MicroDuck_Neck_D0_8_4_4L_single_25p5x40-NPTH.drl",
+        "MicroDuck_Neck_D0_8_4_4L_single_25p5x40-PTH.drl"
+      ]
+    },
+    {
+      "variant": "6up",
+      "zip": "fabrication/D0_8_4_4L_6up/MicroDuck_Neck_D0.8.4_NO_SILK_4L_6up_GERBER.zip",
+      "sha256": "a6e3adf651b36c9c0bff9a833aa2f4d27fbb589843ad886e90fb7d2c53f1a091",
+      "file_count": 10,
+      "copper_layers": 4,
+      "legend_files": 0,
+      "copper_mask_outline_drill_equal_to_previous_export": [
+        "MicroDuck_Neck_D0_8_4_4L_6up_94p5x96-B_Cu.gbl",
+        "MicroDuck_Neck_D0_8_4_4L_6up_94p5x96-B_Mask.gbs",
+        "MicroDuck_Neck_D0_8_4_4L_6up_94p5x96-Edge_Cuts.gm1",
+        "MicroDuck_Neck_D0_8_4_4L_6up_94p5x96-F_Cu.gtl",
+        "MicroDuck_Neck_D0_8_4_4L_6up_94p5x96-F_Mask.gts",
+        "MicroDuck_Neck_D0_8_4_4L_6up_94p5x96-In1_Cu.g1",
+        "MicroDuck_Neck_D0_8_4_4L_6up_94p5x96-In2_Cu.g2",
+        "MicroDuck_Neck_D0_8_4_4L_6up_94p5x96-NPTH.drl",
+        "MicroDuck_Neck_D0_8_4_4L_6up_94p5x96-PTH.drl"
+      ]
+    }
+  ],
+  "all_physical_CAD_records_preserved": true,
+  "no_silkscreen_layers_in_manufacturing_packages": true
+}

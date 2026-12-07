@@ -5,3 +5,5 @@
 .history/
 !d0.8.1/fabrication/**/*.zip
 !d0.8.3/fabrication/**/*.zip
+!d0.8.4/fabrication/**/*.zip
+!d0.8.4/*.zip

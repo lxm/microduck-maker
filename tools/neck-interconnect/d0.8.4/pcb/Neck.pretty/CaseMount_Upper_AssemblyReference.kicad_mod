@@ -1,0 +1,97 @@
+(footprint "CaseMount_Upper_AssemblyReference"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "D2 candidate clearance for manufacturer D1.6 pilot. Screw depth/type unverified. H1/H3 include reference-only assembly 3D models.")
+	(property "Reference" "H3"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1f3e7758-e21d-46b7-80ae-a70ff21066c8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "CASE_PILOT_DRAFT"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "aad1891b-2955-4c02-8aab-8e2b0a213301")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "840774ad-5d6b-408b-8cf6-aecd3a5875c7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a54a7d4e-5799-468a-b81f-7d6710cd5a6a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "MPN" ""
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "723c5bec-fc76-4a9d-940a-2c1579fa1fe9")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" ""
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "41d9bab0-1677-4cda-9bb1-f552cd248ca2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "BOM Comments" "Case pilot coordinates from STEP; fastener depth/type not validated. Reference servo 3D geometry is attached to H1/H3."
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d97af1f0-236e-48ea-8c33-ddb01a5e9c5d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 2 2)
+		(drill 2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "d036d282-97cd-45d3-a6a1-83939504c747")
+	)
+	(embedded_fonts no)
+)

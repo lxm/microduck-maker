@@ -1,0 +1,121 @@
+{
+  "status": "PREPARED",
+  "variant": "D0.8.4 NO SILKSCREEN",
+  "date": "2026-12-07",
+  "scope": "Remove all printed front/back board and footprint artwork; move hidden metadata fields to Fab; update non-electrical assembly notes only.",
+  "reference_numbers_and_values_preserved": true,
+  "BOM_part_numbers_and_quantities_unchanged": true,
+  "all_CPL_and_pin1_coordinate_csv_bytes_unchanged": true,
+  "source_files": [
+    {
+      "path": "pcb/neck_D0.kicad_pcb",
+      "source_sha256": "1a86c9090403a911bf8da852f64798dd1cc4ca7df4ca45bbca6fd7166f5cb5f3",
+      "new_sha256": "28bcf3c2ad96bd0766222eadb5cf115f85b600d51268894bf3b395b715eb7143"
+    },
+    {
+      "path": "pcb/fp-lib-table",
+      "source_sha256": "73a3e5dc85f76cefa999a6c8b21d3193acf2b3fc8fa79965da36f5c6b9d49b97",
+      "new_sha256": "73a3e5dc85f76cefa999a6c8b21d3193acf2b3fc8fa79965da36f5c6b9d49b97"
+    },
+    {
+      "path": "pcb/Neck.kicad_sym",
+      "source_sha256": "988d9a01d8759771a18a050a7dedb41cc89decd5b606293a01129cc4a03d6c30",
+      "new_sha256": "988d9a01d8759771a18a050a7dedb41cc89decd5b606293a01129cc4a03d6c30"
+    },
+    {
+      "path": "pcb/neck_D0.kicad_pro",
+      "source_sha256": "0ae0408dcaf518ceb87512f032fd4a5b7d4765f35caea9b07325ba83efbb95ca",
+      "new_sha256": "0ae0408dcaf518ceb87512f032fd4a5b7d4765f35caea9b07325ba83efbb95ca"
+    },
+    {
+      "path": "pcb/sym-lib-table",
+      "source_sha256": "b451650c739470422616113df0b5da075b6933c36a07d5a9798e08d8ca308d3e",
+      "new_sha256": "b451650c739470422616113df0b5da075b6933c36a07d5a9798e08d8ca308d3e"
+    },
+    {
+      "path": "pcb/neck_D0.kicad_sch",
+      "source_sha256": "349ac58d2a5e6917840d2a857b7ffd42dabecc6c6f7090493c25028ab15e6b85",
+      "new_sha256": "cfc6c82687b997c8a88068225625cf495b8940a84de7c824be4e5c446e01b6d7"
+    },
+    {
+      "path": "pcb/Neck.pretty/TH_C46061726_J1.kicad_mod",
+      "source_sha256": "37de45a088f85f414e393e9587206ad18eeddf8e914062bd042a1e0c219140e6",
+      "new_sha256": "f9a426d1804f74dbcff6e0237b7f3ef6ceed57ceeb2887666b35723c19fdfad3"
+    },
+    {
+      "path": "pcb/Neck.pretty/CJT_A2007WV_3P_PROD.kicad_mod",
+      "source_sha256": "51079128aa5ccdb43a339b33a4fb92491104e59ca3e9b24701c038aba22c3d37",
+      "new_sha256": "3bc0cd483acd1659268df82efab23675b9022da7139886b829f9ecce4764bf86"
+    },
+    {
+      "path": "pcb/Neck.pretty/CaseMount_D2.kicad_mod",
+      "source_sha256": "e2a6f898a553ec29e6f14db7f425b254c73d5d3d2f73e58eb3ead2b217aa3529",
+      "new_sha256": "f6b3b7b3faf878c0198ebe27f67b72fefb930546fcee859fd55da36d72fb6305"
+    },
+    {
+      "path": "pcb/Neck.pretty/TH_C46061726_J3.kicad_mod",
+      "source_sha256": "afe4df23b549f50277ca09d5ada9be9e86c50810259a1006bf2303ae5d06cd9d",
+      "new_sha256": "5eb41782626f16f9c916c32d99eef4119553e6687c9e84cf8588f9b5670b806c"
+    },
+    {
+      "path": "pcb/Neck.pretty/CaseMount_Lower_AssemblyReference.kicad_mod",
+      "source_sha256": "90a2b8fa450e72add2f9d8e753f9049d27fed5e1160d32db3cedc49edab1c8bc",
+      "new_sha256": "1b4437259fe83506afb29d6e892d5b5e2e18272d2ffcb9781c14ec3d12f80aaf"
+    },
+    {
+      "path": "pcb/Neck.pretty/TH_C46061726_J4.kicad_mod",
+      "source_sha256": "dc40591ff75c0ec38c2259d9bbd4ef8bfe4b2f95ad0a52e0a5ab756122ebe957",
+      "new_sha256": "71fccd35d9b4e5b4e52869ec9028842ba29701ec9d6caee1bfe78b53802b05d3"
+    },
+    {
+      "path": "pcb/Neck.pretty/TH_C46061726_J2.kicad_mod",
+      "source_sha256": "0df711751c93488ca6b63ec48cf87793e564dd7bd3ad94f6387265ca639d1448",
+      "new_sha256": "a9e0d85391804a0b64a8e4397758839469975d0fafb6fc733dc26113d757e43e"
+    },
+    {
+      "path": "pcb/Neck.pretty/CaseMount_Upper_AssemblyReference.kicad_mod",
+      "source_sha256": "6ce112b4062a42406480b8bfeed9cef32db8b7921ad3df6b67f2e1e0f79ffef1",
+      "new_sha256": "32a873f726757ebb79f760bcf514e34d9c786fe73764c70ffb3b998c65d7a470"
+    },
+    {
+      "path": "pcb/models3d/A2007WV_3P.step",
+      "source_sha256": "ad2daec779d53d5cdbdfa97045b463f4af4999733ee39ec2f3c62a5e174697d8",
+      "new_sha256": "ad2daec779d53d5cdbdfa97045b463f4af4999733ee39ec2f3c62a5e174697d8"
+    },
+    {
+      "path": "pcb/models3d/Hanxia_C46061726_H6p35_reference.step",
+      "source_sha256": "c9ff21dd0cd75b459c075aabd56f89dba31242600aa8df24d0a7aa9edd0145dd",
+      "new_sha256": "c9ff21dd0cd75b459c075aabd56f89dba31242600aa8df24d0a7aa9edd0145dd"
+    },
+    {
+      "path": "mechanical/panel-6up-face.brep",
+      "source_sha256": "d0d3e20831e3619416f802b3ba0dc7187b25729efe1f7ba568ce04d91051d4a6",
+      "new_sha256": "d0d3e20831e3619416f802b3ba0dc7187b25729efe1f7ba568ce04d91051d4a6"
+    },
+    {
+      "path": "mechanical/panel-6up-manufacturing-geometry.json",
+      "source_sha256": "83933a3db5d1a4692900ba0b757d4d160a6dc49091596b6127822d10c3499b23",
+      "new_sha256": "83933a3db5d1a4692900ba0b757d4d160a6dc49091596b6127822d10c3499b23"
+    },
+    {
+      "path": "mechanical/panel-6up-manufacturing-face.brep",
+      "source_sha256": "28f6eb09adadd55584f1be634a41073786fffd2fdc765e79f6ab00ec002709be",
+      "new_sha256": "28f6eb09adadd55584f1be634a41073786fffd2fdc765e79f6ab00ec002709be"
+    },
+    {
+      "path": "mechanical/board-outline-edges.json",
+      "source_sha256": "7c1ba1671f0ccccad8609af8dc2f44e9691bb4925a946127d557ead37927ce2b",
+      "new_sha256": "7c1ba1671f0ccccad8609af8dc2f44e9691bb4925a946127d557ead37927ce2b"
+    },
+    {
+      "path": "mechanical/panel-layout.json",
+      "source_sha256": "469aa2b016c28d7740324920d4b8fce551e95f1754ce60efa5bdc005869ec9c9",
+      "new_sha256": "469aa2b016c28d7740324920d4b8fce551e95f1754ce60efa5bdc005869ec9c9"
+    },
+    {
+      "path": "mechanical/MicroDuck_Neck_D0_8_4_PCB_assembly.step",
+      "source_sha256": "addd2fea0208dbdf26d75697a719dbe8c5645ecdda7621888392a03163d30aa4",
+      "new_sha256": "addd2fea0208dbdf26d75697a719dbe8c5645ecdda7621888392a03163d30aa4"
+    }
+  ]
+}

@@ -13,9 +13,9 @@
 | 舵机编号与装配对照 | 飞特 HD-1910 版的 15 颗舵机位置、编号与装配检查 | [tools/servo-guide](tools/servo-guide/) · [在线查看](https://lxm.github.io/microduck-servo-guide/) |
 | 零位标定支架 | 6 件 STL、装配参考与代打说明 | [tools/zero-fixture](tools/zero-fixture/) |
 | 硅胶脚底翻模（正在尝试中） | 原尺寸版固定失败、需皮筋兜住；本次硅胶很防滑，后续 A–D 四版待实验 | [下载模具与使用方法](tools/silicone-sole-mold/) |
-| 颈部舵机连接板 | D0.8.3 四层排母版与 D0.8.1 焊线版：KiCad、板级 3D、单板／六联 Gerber、BOM、坐标与装配说明 | [tools/neck-interconnect](tools/neck-interconnect/) |
+| 颈部舵机连接板 | D0.8.4 四层无丝印生产版：KiCad、3D、单板／六联 Gerber、BOM、坐标；保留历史版本 | [最新版与下载](tools/neck-interconnect/d0.8.4/) · [版本索引](tools/neck-interconnect/) |
 
-仓库包含标定与装配工具的源码、第三方资源、使用说明和离线验证程序，以及零位标定支架的 STL 打印文件（不含支架 STEP）、颈部连接板的可编辑 PCB 和板级 STEP。支架保留原设计，已知配合问题和来源说明见其目录。颈部板最新收录 D0.8.3 四层排母版，同时保留 D0.8.1 原配胶壳短线穿孔焊接版。
+仓库包含标定与装配工具的源码、第三方资源、使用说明和离线验证程序，以及零位标定支架的 STL 打印文件（不含支架 STEP）、颈部连接板的可编辑 PCB 和板级 STEP。支架保留原设计，已知配合问题和来源说明见其目录。颈部板最新为 **D0.8.4 无丝印生产版**：无测试点、电容和备用贴片焊盘，六个接口在 B 面，保持原孔径；D0.8.3 和 D0.8.1 继续作为历史版本保留。
 
 ## Orange Pi Zero 3W 固件
 

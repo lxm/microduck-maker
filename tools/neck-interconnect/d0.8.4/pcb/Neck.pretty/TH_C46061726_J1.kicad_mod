@@ -1,0 +1,275 @@
+(footprint "TH_C46061726_J1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Production TH only; original hole centres and diameters unchanged; pin1 DATA, pin2 VBUS, pin3 GND.")
+	(property "Reference" "J1"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ecbb9909-ff38-4b7c-9715-6f7af4ffd022")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "HX_PM2.0_1x3_H6.35"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "821baf95-5849-40f8-baea-21b45c71a70a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/5e72b1bb490a9c8dfd5b90cf1a3549df.pdf?productCode=C46061726"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "afc89801-5286-49b9-b7f3-340726d9d6ce")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "55c7142a-fe24-4053-9b80-53f7541e14b1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "MPN" "HX PM2.0-1x3P ZC H6.35"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "77de3301-489a-4472-8b53-68758a1d791b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "hanxia"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "45e79807-1448-41f2-9d47-2739a4910849")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "BOM Comments" "C46061726 TH header. Original 0.70mm holes retained by user instruction; end lands extended tangentially away from horn clearance, centre land enlarged. No silkscreen; identify pin1 from assembly_details.csv. No SMT alternatives. Tack one pin, align housing, then solder remaining pins."
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c69d3076-f997-4c8f-b3d5-0ffa80368a82")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Parts per Reference" "1"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "de6e39f3-a357-4c63-8c82-001b9cfee321")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Assembly Method" "Through-hole on B.Cu; no spacers. No alternate population."
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "57e33921-f72d-4089-aa25-dbb03ea6e62d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC" "C46061726"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bd4c0b81-49b6-49c7-9c39-1004af611461")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	
+	
+	(fp_line
+		(start -3.55 -1.35)
+		(end -3.55 1.35)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "4781c85a-3a0c-4b4d-97a0-cb26f14bc29d")
+	)
+	(fp_line
+		(start -3.55 1.35)
+		(end 3.55 1.35)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "b73bad14-9e30-455f-bcd1-c01def9eec61")
+	)
+	(fp_line
+		(start 3.55 -1.35)
+		(end -3.55 -1.35)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "85384276-1b5f-43de-8799-6bc8d7ad0f98")
+	)
+	(fp_line
+		(start 3.55 1.35)
+		(end 3.55 -1.35)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "89dccf7a-7dfc-4fc9-9733-ac789d09770d")
+	)
+	(fp_line
+		(start -3.45 -0.65)
+		(end -3.45 0.65)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "5dbab8d8-0a1c-4727-bdba-50a19c9e07e6")
+	)
+	(fp_line
+		(start -3.2 -1)
+		(end -3.2 1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "217acd98-d5ab-4a08-a7cf-4f6998fd2a14")
+	)
+	(fp_line
+		(start -3.2 1)
+		(end 3.2 1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "418e16b9-9384-4b44-85e2-9495d0432acc")
+	)
+	(fp_line
+		(start 3.2 -1)
+		(end -3.2 -1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "e8c19dd6-1ac8-42c9-8a1a-56a3de088d68")
+	)
+	(fp_line
+		(start 3.2 1)
+		(end 3.2 -1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "ef1568cd-4635-4fd2-81e8-0aecde8de4da")
+	)
+	(fp_line
+		(start 3.45 -0.65)
+		(end 3.45 0.65)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "81289869-5d0d-4578-aa50-32f7fd1a14fe")
+	)
+	(pad "1" thru_hole oval
+		(at -2 0 301.9334639)
+		(size 1.8 1.2)
+		(drill 0.7)
+		(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.05)
+		(zone_connect 1)
+		(thermal_bridge_angle 45)
+		(thermal_gap 0.25)
+		(uuid "d1596454-43ee-4ac0-8c2c-1ce699b1bcf3")
+	)
+	(pad "2" thru_hole circle
+		(at 0 0)
+		(size 1.5 1.5)
+		(drill 0.7)
+		(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.05)
+		(zone_connect 1)
+		(thermal_gap 0.25)
+		(uuid "89738ac6-26dd-4d9b-926e-48c90e0bcca2")
+	)
+	(pad "3" thru_hole oval
+		(at 2 0 314.7870055)
+		(size 1.8 1.2)
+		(drill 0.7)
+		(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.05)
+		(zone_connect 2)
+		(thermal_bridge_angle 45)
+		(thermal_gap 0.25)
+		(uuid "7eaa8971-2ab7-4eb2-9790-6a9467e0c808")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/models3d/Hanxia_C46061726_H6p35_reference.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

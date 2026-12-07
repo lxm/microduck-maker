@@ -1,0 +1,8 @@
+MicroDuck Neck D0.8.4 PRODUCTION / 94.5 x 96mm, 3x2 six-up
+FR-4 / 4 layers / 1.6mm / outer each1oz / inner each0.5oz
+Layer order: F.Cu / In1.Cu VBUS / In2.Cu GND / B.Cu
+J1-J4 holes0.70mm, J5/J6 holes0.85mm: DO NOT ENLARGE; preserve original fit.
+Inner profile radius0.60mm: routing cutter diameter <=1.2mm.
+All6 connectors on Bottom. No capacitor, no testpoint, no SMT alternative.
+Already panelized; no automatic re-panel. Routed+NPTH mouse bites, no V-cut. Depanel before TH assembly.
+NO SILKSCREEN ON EITHER SIDE. No legend layers in Gerber ZIP.

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "archive": "MicroDuck_Neck_D0.8.4_NO_SILK_20261207.zip",
+  "sha256": "62ab47558eaac5516f11139632c3e346adf0fba8d3dc9413ecce37a6907db390",
+  "bytes": 2281590,
+  "files": 76,
+  "archive_bytes_match_checked_files": true,
+  "no_legend_files_in_either_four_layer_Gerber_package": true
+}

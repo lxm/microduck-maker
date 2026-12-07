@@ -1,0 +1,55 @@
+{
+  "name": "MicroDuck Neck Interconnect",
+  "revision": "D0.8.4",
+  "date": "2026-12-07",
+  "status": "PRODUCTION_ARTWORK_CHECKED",
+  "board_bbox_mm": [
+    25.5,
+    40
+  ],
+  "body_width_mm": 20,
+  "tab_side_F_view": "left",
+  "shaft_spacing_mm": 50,
+  "board_thickness_mm": 1.6,
+  "board_inner_z_mm": -19.5,
+  "copper_layers": 4,
+  "copper_weight_oz": [
+    1,
+    0.5,
+    0.5,
+    1
+  ],
+  "stack_order": [
+    "F.Cu",
+    "In1.Cu VBUS_SERVO",
+    "In2.Cu GND",
+    "B.Cu"
+  ],
+  "connector_side": "B.Cu",
+  "testpoints": 0,
+  "SMT_alternative_pads": 0,
+  "capacitors": 0,
+  "github_silkscreen": false,
+  "mechanical_support": "Original flush plane; no spacers or support stack added.",
+  "hole_policy": "Original retained hole diameters and positions unchanged: J1-J4 0.70mm, J5/J6 0.85mm, H1-H4 2.00mm.",
+  "source_revision": "D0.8.3",
+  "power": "Unregulated 2S battery bus, max8.4V. No local bulk capacitor or voltage conversion.",
+  "panel": {
+    "layout": [
+      3,
+      2
+    ],
+    "bbox_mm": [
+      94.5,
+      96
+    ],
+    "mouse_bites": true,
+    "Vscore": false
+  },
+  "inner_plane_filled_area_mm2": {
+    "In1.Cu": 637.966081229314,
+    "In2.Cu": 660.504854403757
+  },
+  "variant": "NO_SILKSCREEN",
+  "silkscreen": false
+}

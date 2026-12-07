@@ -78,3 +78,4 @@ def main():
 if __name__ == '__main__':
     main()
     subprocess.run([sys.executable, str(Path(__file__).with_name('validate_d083.py'))], check=True)
+    subprocess.run([sys.executable, str(Path(__file__).with_name('validate_d084.py'))], check=True)
