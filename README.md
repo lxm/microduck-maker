@@ -20,11 +20,21 @@
 
 ## DS3566 头部主板 R1D
 
-[查看主板实拍和接口改动](tools/MicroDuck_DS3566_Head_R1D/) · [下载工程与上下壳](https://github.com/lxm/microduck-maker/raw/refs/heads/main/tools/MicroDuck_DS3566_Head_R1D/MicroDuck_DS3566_Head_R1D.zip) · [在爱发电支持项目](https://afdian.com/item/7bd6b6d8f14d11f1a60a525400c8052f)
+[查看 3D 渲染、实拍和装配说明](tools/MicroDuck_DS3566_Head_R1D/) · [下载工程与上下壳](https://github.com/lxm/microduck-maker/raw/refs/heads/main/tools/MicroDuck_DS3566_Head_R1D/MicroDuck_DS3566_Head_R1D.zip) · [在爱发电支持项目](https://afdian.com/item/7bd6b6d8f14d11f1a60a525400c8052f)
 
-R1D 的喇叭座改用 SH1.0 两针立贴。打印时请配套使用 **1.80 mm 主板槽** 的 [7 槽上盖](tools/MicroDuck_DS3566_Head_R1D/enclosure/02_上盖_一排散热孔_7槽_主板槽1.80mm.stl) 和 [9 槽下壳](tools/MicroDuck_DS3566_Head_R1D/enclosure/03_下壳_下巴散热孔_9槽_主板槽1.80mm.stl)。下图为早期样板，R1D 新喇叭座和线束仍待试装。
+R1D 的喇叭座改用 SH1.0 两针立贴。打印时请配套使用 **1.80 mm 主板槽** 的 [7 槽上盖](tools/MicroDuck_DS3566_Head_R1D/enclosure/02_上盖_一排散热孔_7槽_主板槽1.80mm.stl) 和 [9 槽下壳](tools/MicroDuck_DS3566_Head_R1D/enclosure/03_下壳_下巴散热孔_9槽_主板槽1.80mm.stl)。R1D 新喇叭座和线束仍待试装。
 
-[![早期 DS3566 样板的散热器、离心风扇与摄像头](tools/MicroDuck_DS3566_Head_R1D/photos/fan-side-left-90.png)](tools/MicroDuck_DS3566_Head_R1D/)
+| 正面 · 摄像头排线座 | 背面 · 核心板和外设接口 |
+|:---:|:---:|
+| ![R1D 正面 3D 渲染](tools/MicroDuck_DS3566_Head_R1D/renders/r1d-front.png) | ![R1D 背面 3D 渲染](tools/MicroDuck_DS3566_Head_R1D/renders/r1d-back.png) |
+
+上图由 R1D 工程渲染，核心板使用简化模型。[查看早期样板实拍](tools/MicroDuck_DS3566_Head_R1D/#样板实拍)
+
+**R1D 原创设计采用 [CC BY-NC-SA 4.0](tools/MicroDuck_DS3566_Head_R1D/LICENSE)。商业使用或批量生产，请先联系我。**
+
+| 微信联系 lxm | 微信捐赠 |
+|:---:|:---:|
+| <img src="tools/MicroDuck_DS3566_Head_R1D/contact/wechat.png" width="220" alt="微信联系 lxm"> | <img src="tools/MicroDuck_DS3566_Head_R1D/contact/wechat-donation.png" width="244" alt="微信捐赠二维码"> |
 
 ## Orange Pi Zero 3W 固件
 
@@ -106,7 +116,7 @@ python3 scripts/validate.py
 - 标定工具引用的 Kissqy 参考代码保留其**个人非商业使用许可**；其 3D 模型与 Three.js 分别保留上游模型许可、MIT 许可。
 - 装配工具的 CAD 衍生模型采用 **CC BY-NC-SA 4.0**，保留机械行者Robo、fanhao375 和 Pollen Robotics 的署名。
 - 零位标定支架来自交流群分享，暂无原始发布链接，作者与模型许可尚未确认；其 STL 与模型截图不纳入软件 MIT 许可，详见该目录说明。
-- [DS3566 头部主板 R1D](tools/MicroDuck_DS3566_Head_R1D/) 的原创电路与制板文件采用 MIT，配套上下壳沿用上游模型的署名、非商业、相同方式共享要求。
+- [DS3566 头部主板 R1D](tools/MicroDuck_DS3566_Head_R1D/) 的原创电路、制板文件、说明和渲染图采用 CC BY-NC-SA 4.0，配套上下壳沿用上游模型的署名、非商业、相同方式共享要求。
 - 颈部板的原创 PCB、简化连接器模型、脚本与说明适用 MIT；原厂舵机 CAD 未打包。D0.8.3 的 KiCad 电容封装／模型适用 CC BY-SA 4.0 及 KiCad 库例外，见 [资料来源与许可](tools/neck-interconnect/d0.8.3/docs/provenance.md)。
 - 不同目录的许可范围见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。MIT 不覆盖上述单独授权的资源，不能将整个下载包理解为统一 MIT 授权。
 

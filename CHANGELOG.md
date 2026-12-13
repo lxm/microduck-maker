@@ -2,7 +2,8 @@
 
 ## 未发布 — 2026-12-13
 
-- 公开 [MicroDuck DS3566 头部主板 R1D](tools/MicroDuck_DS3566_Head_R1D/) 的嘉立创 EDA 工程、Gerber、BOM、坐标和 1.80 mm 主板槽上下壳 STL，附早期样板实拍和 J501 改版对照。PCB DRC 通过，R1D 喇叭座及线束仍待试装。
+- 公开 [MicroDuck DS3566 头部主板 R1D](tools/MicroDuck_DS3566_Head_R1D/) 的嘉立创 EDA 工程、Gerber、BOM、坐标和 1.80 mm 主板槽上下壳 STL，附早期样板实拍和正反面 3D 渲染。PCB DRC 通过，R1D 喇叭座及线束仍待试装。
+- R1D 原创设计资料改用 [CC BY-NC-SA 4.0](tools/MicroDuck_DS3566_Head_R1D/LICENSE)，新增[微信联系与捐赠入口](tools/MicroDuck_DS3566_Head_R1D/#联系与支持)。商业使用或批量生产请先联系作者。
 
 ## 未发布 — 2026-12-07
 

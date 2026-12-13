@@ -1,10 +1,10 @@
 # 来源与许可范围
 
-仓库根目录 MIT 许可证适用于 lxm 原创界面、维护逻辑、脚本和说明，不覆盖本页列出的另行许可代码、第三方代码、几何模型或 CAD 衍生资源。
+仓库根目录 MIT 许可证适用于 lxm 原创界面、维护逻辑、脚本和说明，不覆盖本页列出的另行许可设计资料和代码、第三方代码、几何模型或 CAD 衍生资源。
 
 ## DS3566 头部主板 R1D
 
-[头部主板](tools/MicroDuck_DS3566_Head_R1D/) 的原创电路、制板文件与说明使用[目录内 MIT 许可](tools/MicroDuck_DS3566_Head_R1D/LICENSE)。设计参考了 Pollen Robotics 的 [Robot HAT](https://github.com/pollen-robotics/elec_RPI_Robot_HAT)，保留 [Apache-2.0 原文](tools/MicroDuck_DS3566_Head_R1D/HAT-LICENSE.txt)。工程内的第三方封装和实拍图不纳入该 MIT 许可。
+[头部主板](tools/MicroDuck_DS3566_Head_R1D/) 的原创电路、制板文件、说明和渲染图采用 [CC BY-NC-SA 4.0](tools/MicroDuck_DS3566_Head_R1D/LICENSE)。设计参考了 Pollen Robotics 的 [Robot HAT](https://github.com/pollen-robotics/elec_RPI_Robot_HAT)，保留 [Apache-2.0 原文](tools/MicroDuck_DS3566_Head_R1D/HAT-LICENSE.txt)。第三方封装、实拍图和微信二维码不纳入上述设计资料许可。商业使用或批量生产，请先[联系 lxm](tools/MicroDuck_DS3566_Head_R1D/#联系与支持)。
 
 [配套上下壳](tools/MicroDuck_DS3566_Head_R1D/enclosure/) 保留 Pollen Robotics 和 Microduck 模型贡献者的署名及[上游模型许可](https://github.com/pollen-robotics/microduck_rl#license)的非商业、相同方式共享要求。改动包括上盖七槽、下巴九槽散热开口，以及 1.80 mm 主板槽。
 
