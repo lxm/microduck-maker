@@ -1,0 +1,8 @@
+# Preserve project and manufacturing data on checkout.
+*.eprj3 -text
+sch/** -text
+pcb/** -text
+production/** -text
+*.stl binary
+*.zip binary
+HAT-LICENSE.txt -text

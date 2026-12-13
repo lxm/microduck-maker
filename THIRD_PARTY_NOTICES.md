@@ -2,6 +2,12 @@
 
 仓库根目录 MIT 许可证适用于 lxm 原创界面、维护逻辑、脚本和说明，不覆盖本页列出的另行许可代码、第三方代码、几何模型或 CAD 衍生资源。
 
+## DS3566 头部主板 R1D
+
+[头部主板](tools/MicroDuck_DS3566_Head_R1D/) 的原创电路、制板文件与说明使用[目录内 MIT 许可](tools/MicroDuck_DS3566_Head_R1D/LICENSE)。设计参考了 Pollen Robotics 的 [Robot HAT](https://github.com/pollen-robotics/elec_RPI_Robot_HAT)，保留 [Apache-2.0 原文](tools/MicroDuck_DS3566_Head_R1D/HAT-LICENSE.txt)。工程内的第三方封装和实拍图不纳入该 MIT 许可。
+
+[配套上下壳](tools/MicroDuck_DS3566_Head_R1D/enclosure/) 保留 Pollen Robotics 和 Microduck 模型贡献者的署名及[上游模型许可](https://github.com/pollen-robotics/microduck_rl#license)的非商业、相同方式共享要求。改动包括上盖七槽、下巴九槽散热开口，以及 1.80 mm 主板槽。
+
 ## 颈部连接板
 
 `tools/neck-interconnect/d0.8.4/` 为无丝印生产版，原创 PCB、简化连接器模型、脚本与说明沿用本项目 MIT；未分发厂商舵机 CAD 和厂商 PDF。C1 及其 KiCad 电容封装／模型已从此版本移除，D0.8.3 中对应库资源的独立许可仍按下文保留。当前版本来源、归档范围与检查说明见 [D0.8.4 资料来源](tools/neck-interconnect/d0.8.4/docs/provenance.md)。

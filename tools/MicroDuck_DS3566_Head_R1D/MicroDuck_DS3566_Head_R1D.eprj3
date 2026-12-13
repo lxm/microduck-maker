@@ -1,0 +1,162 @@
+{
+  "name": "MicroDuck_DS3566_Head_R1D",
+  "owner_uuid": "08e6c490d24d4bce681d6e59f476295a",
+  "creator_uuid": "08e6c490d24d4bce681d6e59f476295a",
+  "created_at": "2026-11-21 20:42:41",
+  "updated_at": "2026-11-21 21:20:27",
+  "modifier_uuid": "08e6c490d24d4bce681d6e59f476295a",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "",
+  "branch_uuid": "",
+  "pcb_count": 1,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "ba6adbd1ba9722a1": {
+        "uuid": "ba6adbd1ba9722a1",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "65bace25b8750c49": {
+        "uuid": "65bace25b8750c49",
+        "name": "Head",
+        "board": "ba6adbd1ba9722a1",
+        "source": "",
+        "version": "1795290494254",
+        "updateTime": 1795290494254
+      }
+    },
+    "sheets": {
+      "f5ab698d081ed36f": {
+        "uuid": "f5ab698d081ed36f",
+        "title": "01_2S_Input",
+        "schematic_uuid": "65bace25b8750c49",
+        "zIndex": 1,
+        "source": "",
+        "version": "1795267227490",
+        "updateTime": 1795267227490
+      },
+      "1b0c4a18b90acdcc": {
+        "uuid": "1b0c4a18b90acdcc",
+        "title": "02_Power_Rails",
+        "schematic_uuid": "65bace25b8750c49",
+        "zIndex": 2,
+        "source": "",
+        "version": "1795290493039",
+        "updateTime": 1795290493039
+      },
+      "9cee7bf74db70831": {
+        "uuid": "9cee7bf74db70831",
+        "title": "03_USB",
+        "schematic_uuid": "65bace25b8750c49",
+        "zIndex": 3,
+        "source": "",
+        "version": "1795289770853",
+        "updateTime": 1795289770853
+      },
+      "85559588e5f27097": {
+        "uuid": "85559588e5f27097",
+        "title": "04_Optics",
+        "schematic_uuid": "65bace25b8750c49",
+        "zIndex": 4,
+        "source": "",
+        "version": "1795289572431",
+        "updateTime": 1795289572431
+      },
+      "73bcc581d49d6ac1": {
+        "uuid": "73bcc581d49d6ac1",
+        "title": "05_Servo",
+        "schematic_uuid": "65bace25b8750c49",
+        "zIndex": 5,
+        "source": "",
+        "version": "1795290494254",
+        "updateTime": 1795290494254
+      },
+      "e20b7e98ed772a8e": {
+        "uuid": "e20b7e98ed772a8e",
+        "title": "06_Audio",
+        "schematic_uuid": "65bace25b8750c49",
+        "zIndex": 6,
+        "source": "",
+        "version": "1795289574088",
+        "updateTime": 1795289574088
+      },
+      "932062eaf7f874aa": {
+        "uuid": "932062eaf7f874aa",
+        "title": "07_Expansion",
+        "schematic_uuid": "65bace25b8750c49",
+        "zIndex": 7,
+        "source": "",
+        "version": "1795267227490",
+        "updateTime": 1795267227490
+      },
+      "d709bc2e150e4d4a": {
+        "uuid": "d709bc2e150e4d4a",
+        "title": "08_SOM_Control",
+        "schematic_uuid": "65bace25b8750c49",
+        "zIndex": 8,
+        "source": "",
+        "version": "1795289575319",
+        "updateTime": 1795289575319
+      },
+      "48939391b10f2e57": {
+        "uuid": "48939391b10f2e57",
+        "title": "09_SOM_Interfaces",
+        "schematic_uuid": "65bace25b8750c49",
+        "zIndex": 9,
+        "source": "",
+        "version": "1795267227490",
+        "updateTime": 1795267227490
+      },
+      "853c6228d78f5d76": {
+        "uuid": "853c6228d78f5d76",
+        "title": "10_SOM_Ground",
+        "schematic_uuid": "65bace25b8750c49",
+        "zIndex": 10,
+        "source": "",
+        "version": "1795267227490",
+        "updateTime": 1795267227490
+      },
+      "e2b9bda768bd28ad": {
+        "uuid": "e2b9bda768bd28ad",
+        "title": "11_SOM_Unused",
+        "schematic_uuid": "65bace25b8750c49",
+        "zIndex": 11,
+        "source": "",
+        "version": "1795289658138",
+        "updateTime": 1795289658138
+      }
+    },
+    "pcbs": {
+      "4ac03201d252ccfd": {
+        "uuid": "4ac03201d252ccfd",
+        "title": "Head",
+        "board": "ba6adbd1ba9722a1",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1796649913731",
+        "updateTime": 1796649913731
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "08e6c490d24d4bce681d6e59f476295a"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "",
+    "settings": {}
+  }
+}
